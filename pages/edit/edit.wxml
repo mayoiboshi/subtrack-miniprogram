@@ -1,0 +1,388 @@
+<view class="page">
+  <view class="form-card card">
+    <view class="field">
+      <view class="label-row">
+        <text class="label">名称</text>
+        <text class="required">*</text>
+      </view>
+      <input
+        class="input {{errors.name ? 'has-error' : ''}}"
+        placeholder="例如：ChatGPT Plus"
+        placeholder-class="placeholder"
+        value="{{form.name}}"
+        maxlength="30"
+        confirm-type="done"
+        bindinput="onNameInput"
+      />
+      <text wx:if="{{errors.name}}" class="error">{{errors.name}}</text>
+    </view>
+
+    <view class="field">
+      <view class="label-row">
+        <text class="label">图标</text>
+        <text class="optional">内置品牌 · 自定义上传</text>
+      </view>
+      <view class="icon-picker" bindtap="openIconSheet" hover-class="icon-picker-hover">
+        <view class="icon-preview">
+          <image
+            wx:if="{{iconPreview.type === 'image'}}"
+            class="icon-preview-img"
+            src="{{iconPreview.src}}"
+            mode="aspectFill"
+          />
+          <text wx:else class="icon-preview-emoji">{{iconPreview.emoji}}</text>
+        </view>
+        <view class="icon-picker-main">
+          <text class="icon-picker-title">{{iconTitle}}</text>
+          <text class="icon-picker-sub">{{iconSub}}</text>
+        </view>
+        <text class="icon-picker-arrow">›</text>
+      </view>
+      <text class="hint">输入订阅名称会自动匹配品牌图标，也可以手动挑选或上传图片</text>
+    </view>
+
+    <view class="field">
+      <view class="label-row">
+        <text class="label">分类</text>
+      </view>
+      <view class="cat-grid">
+        <view
+          wx:for="{{categories}}"
+          wx:key="value"
+          class="cat-item cat-{{item.value}} {{form.category === item.value ? 'active' : ''}}"
+          bindtap="onCategoryTap"
+          data-value="{{item.value}}"
+        >
+          <text class="cat-emoji">{{item.icon}}</text>
+          <text class="cat-name">{{item.label}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="field-row">
+      <view class="field field-half">
+        <view class="label-row">
+          <text class="label">金额</text>
+          <text class="required">*</text>
+        </view>
+        <view class="amount-box {{errors.amount ? 'has-error' : ''}}">
+          <text class="amount-symbol">{{currencySymbol}}</text>
+          <input
+            class="amount-input"
+            type="digit"
+            placeholder="0"
+            placeholder-class="placeholder"
+            value="{{form.amount}}"
+            maxlength="12"
+            bindinput="onAmountInput"
+          />
+        </view>
+        <text wx:if="{{errors.amount}}" class="error">{{errors.amount}}</text>
+      </view>
+      <view class="field field-half">
+        <view class="label-row">
+          <text class="label">币种</text>
+        </view>
+        <picker
+          mode="selector"
+          range="{{currencyLabels}}"
+          value="{{currencyIndex}}"
+          bindchange="onCurrencyChange"
+        >
+          <view class="picker-box">
+            <text class="picker-text">{{currencyLabel}}</text>
+            <text class="picker-arrow">⌄</text>
+          </view>
+        </picker>
+      </view>
+    </view>
+
+    <view class="field" wx:if="{{form.currency !== 'CNY'}}">
+      <view class="label-row">
+        <text class="label">折合人民币金额</text>
+        <text class="exchange-badge">{{exchangeStatus}}</text>
+      </view>
+      <view class="rate-result {{errors.cnyAmount ? 'has-error' : ''}}">
+        <text class="rate-result-symbol">¥</text>
+        <text class="rate-result-value">{{convertedCny}}</text>
+        <view
+          class="rate-refresh {{exchangeLoading ? 'disabled' : ''}}"
+          bindtap="onRefreshRate"
+        >{{exchangeLoading ? '获取中…' : '更新汇率'}}</view>
+      </view>
+      <text class="hint">按 {{exchangeRateText}} 自动计算，金额随原币金额和汇率更新</text>
+      <text wx:if="{{exchangeError}}" class="error">{{exchangeError}}</text>
+      <text wx:if="{{errors.cnyAmount}}" class="error">{{errors.cnyAmount}}</text>
+    </view>
+
+    <view class="field">
+      <view class="label-row">
+        <text class="label">扣费周期</text>
+        <text class="required">*</text>
+      </view>
+      <view class="chip-row">
+        <view
+          wx:for="{{cycles}}"
+          wx:key="value"
+          class="option-chip {{form.cycle === item.value ? 'active' : ''}}"
+          bindtap="onCycleTap"
+          data-value="{{item.value}}"
+        >{{item.label}}</view>
+      </view>
+
+      <view wx:if="{{form.cycle === 'custom'}}" class="custom-cycle">
+        <view class="custom-cycle-row">
+          <text class="custom-cycle-prefix">每</text>
+          <input
+            class="input interval-input {{errors.intervalCount ? 'has-error' : ''}}"
+            type="number"
+            maxlength="4"
+            placeholder="1"
+            placeholder-class="placeholder"
+            value="{{form.intervalCount}}"
+            bindinput="onIntervalCountInput"
+          />
+          <view class="unit-row">
+            <view
+              wx:for="{{intervalUnits}}"
+              wx:key="value"
+              class="unit-chip {{form.intervalUnit === item.value ? 'active' : ''}}"
+              bindtap="onIntervalUnitTap"
+              data-value="{{item.value}}"
+            >{{item.label}}</view>
+          </view>
+        </view>
+        <text class="hint">每 {{form.intervalCount || 'X'}}{{form.intervalUnit === 'day' ? '天' : form.intervalUnit === 'year' ? '年' : '个月'}}扣一次费，支持 1–9999</text>
+        <text wx:if="{{errors.intervalCount}}" class="error">{{errors.intervalCount}}</text>
+        <text wx:if="{{errors.intervalUnit}}" class="error">{{errors.intervalUnit}}</text>
+      </view>
+      <text wx:if="{{errors.cycle}}" class="error">{{errors.cycle}}</text>
+    </view>
+
+    <view class="field">
+      <view class="label-row">
+        <text class="label">开始时间</text>
+        <text class="required">*</text>
+      </view>
+      <view class="start-row">
+        <picker
+          class="start-date-picker"
+          mode="date"
+          value="{{form.startDate}}"
+          start="2000-01-01"
+          end="2099-12-31"
+          bindchange="onDateChange"
+        >
+          <view class="picker-box {{errors.startDate ? 'has-error' : ''}}">
+            <text>{{form.startDate}}</text>
+            <text class="picker-arrow">›</text>
+          </view>
+        </picker>
+        <picker
+          class="start-time-picker"
+          mode="time"
+          value="{{form.startTime}}"
+          bindchange="onStartTimeChange"
+        >
+          <view class="picker-box {{errors.startDate ? 'has-error' : ''}}">
+            <text>{{form.startTime}}</text>
+            <text class="picker-arrow">›</text>
+          </view>
+        </picker>
+      </view>
+      <picker
+        mode="selector"
+        range="{{timeZones}}"
+        range-key="label"
+        value="{{timeZoneIndex}}"
+        bindchange="onTimeZoneChange"
+      >
+        <view class="picker-box timezone-box {{errors.timeZone ? 'has-error' : ''}}">
+          <text class="timezone-icon">🌐</text>
+          <text class="picker-text timezone-text">{{timeZoneLabel}}</text>
+          <text class="picker-arrow">›</text>
+        </view>
+      </picker>
+      <text class="hint">按所选时区的本地时间开始，保存为 UTC 时间戳；续费日按同一时区顺延</text>
+      <text class="timezone-hint">{{timeZoneHint}}</text>
+      <text wx:if="{{errors.startDate}}" class="error">{{errors.startDate}}</text>
+      <text wx:if="{{errors.timeZone}}" class="error">{{errors.timeZone}}</text>
+    </view>
+
+    <view class="trial-box">
+      <view class="switch-row trial-switch-row">
+        <view class="switch-main">
+          <view class="switch-title">低价或免费试用</view>
+          <view class="switch-sub">开始即按试用价扣费（填 0 为免费）；试用结束再按常规价续费</view>
+        </view>
+        <switch
+          checked="{{form.trialEnabled}}"
+          color="#6C5CE7"
+          bindchange="onTrialToggle"
+        />
+      </view>
+      <view wx:if="{{form.trialEnabled}}" class="trial-days-row">
+        <text class="trial-days-label">试用价（{{form.currency}}）</text>
+        <view class="trial-days-input-wrap {{errors.trialPrice ? 'has-error' : ''}}">
+          <text class="trial-price-symbol">{{currencySymbol}}</text>
+          <input
+            class="trial-days-input trial-price-input"
+            type="digit"
+            maxlength="10"
+            placeholder="0"
+            placeholder-class="placeholder"
+            value="{{form.trialPrice}}"
+            bindinput="onTrialPriceInput"
+          />
+        </view>
+      </view>
+      <text wx:if="{{errors.trialPrice}}" class="error">{{errors.trialPrice}}</text>
+      <view wx:if="{{form.trialEnabled}}" class="trial-days-row">
+        <text class="trial-days-label">试用天数</text>
+        <view class="trial-days-input-wrap {{errors.trialDays ? 'has-error' : ''}}">
+          <input
+            class="trial-days-input"
+            type="number"
+            maxlength="3"
+            placeholder="7"
+            placeholder-class="placeholder"
+            value="{{form.trialDays}}"
+            bindinput="onTrialDaysInput"
+          />
+          <text class="trial-days-unit">天</text>
+        </view>
+      </view>
+      <text wx:if="{{form.trialEnabled}}" class="hint trial-hint">{{trialHint}}</text>
+      <text wx:if="{{errors.trialDays}}" class="error">{{errors.trialDays}}</text>
+    </view>
+
+    <view class="field">
+      <view class="label-row">
+        <text class="label">付款方式</text>
+        <text class="required">*</text>
+      </view>
+      <view class="chip-row">
+        <view
+          wx:for="{{paymentMethods}}"
+          wx:key="value"
+          class="option-chip {{form.paymentMethod === item.value ? 'active' : ''}}"
+          bindtap="onPaymentTap"
+          data-value="{{item.value}}"
+        >{{item.label}}</view>
+      </view>
+      <text wx:if="{{errors.paymentMethod}}" class="error">{{errors.paymentMethod}}</text>
+    </view>
+
+    <view class="switch-row">
+      <view class="switch-main">
+        <view class="switch-title">自动续费</view>
+        <view class="switch-sub">关闭后标记为手动续费，仍会计算续费日</view>
+      </view>
+      <switch
+        checked="{{form.autoRenew}}"
+        color="#6C5CE7"
+        disabled="{{form.cycle === 'once'}}"
+        bindchange="onAutoRenewChange"
+      />
+    </view>
+
+    <view class="field field-last">
+      <view class="label-row">
+        <text class="label">备注</text>
+        <text class="optional">选填</text>
+      </view>
+      <textarea
+        class="textarea"
+        placeholder="例如：家庭组、优惠到期日、扣款卡"
+        placeholder-class="placeholder"
+        value="{{form.note}}"
+        maxlength="100"
+        auto-height
+        bindinput="onNoteInput"
+      />
+    </view>
+  </view>
+
+  <view wx:if="{{previewMonthly}}" class="preview card">
+    <view class="preview-item">
+      <text class="preview-label">折合月均</text>
+      <text class="preview-value">{{previewMonthly}}</text>
+    </view>
+    <view class="preview-divider"></view>
+    <view class="preview-item">
+      <text class="preview-label">{{previewNextLabel}}</text>
+      <text class="preview-value preview-date">{{previewNext}}</text>
+    </view>
+  </view>
+
+  <block wx:if="{{isEdit}}">
+    <button class="btn-reset action-outline" bindtap="onAddCalendar">📅 添加到手机日历</button>
+    <button class="btn-reset action-danger" bindtap="onDelete">删除这个订阅</button>
+  </block>
+
+  <view class="footer">
+    <button class="save-btn" bindtap="onSave">{{isEdit ? '保存修改' : '添加订阅'}}</button>
+  </view>
+
+  <view wx:if="{{iconSheetOpen}}" class="sheet-mask" bindtap="closeIconSheet" catchtouchmove="noop">
+    <view class="icon-sheet" catchtap="noop">
+      <view class="sheet-handle"></view>
+      <view class="sheet-head">
+        <text class="sheet-title">选择订阅图标</text>
+        <text class="sheet-close" bindtap="closeIconSheet">完成</text>
+      </view>
+      <view class="sheet-search">
+        <text class="sheet-search-icon">⌕</text>
+        <input
+          class="sheet-search-input"
+          placeholder="搜索品牌，如 ChatGPT、QQ音乐"
+          placeholder-class="placeholder"
+          value="{{iconQuery}}"
+          confirm-type="search"
+          bindinput="onBrandSearch"
+        />
+      </view>
+      <scroll-view scroll-x enhanced enable-flex show-scrollbar="{{false}}" class="icon-cat-scroll">
+        <view class="icon-cat-row">
+          <view
+            wx:for="{{iconCategories}}"
+            wx:key="value"
+            class="icon-cat-chip {{iconCategory === item.value ? 'active' : ''}}"
+            bindtap="onIconCategoryTap"
+            data-value="{{item.value}}"
+          >{{item.label}}</view>
+        </view>
+      </scroll-view>
+      <view class="custom-icon-row">
+        <view class="custom-icon-info">
+          <view class="custom-icon-plus">＋</view>
+          <view>
+            <view class="custom-icon-title">上传自定义图标</view>
+            <view class="custom-icon-sub">从相册选择或拍照，自动保存到本地</view>
+          </view>
+        </view>
+        <view class="custom-upload-btn" bindtap="onCustomIconTap">选择图片</view>
+      </view>
+      <scroll-view scroll-y class="brand-scroll">
+        <view class="brand-grid">
+          <view
+            wx:for="{{filteredBrands}}"
+            wx:key="id"
+            class="brand-item {{form.iconId === item.id ? 'active' : ''}}"
+            bindtap="onBrandTap"
+            data-id="{{item.id}}"
+          >
+            <image class="brand-img" src="{{item.src}}" mode="aspectFill" lazy-load />
+            <text class="brand-name">{{item.name}}</text>
+          </view>
+        </view>
+        <view wx:if="{{filteredBrands.length === 0}}" class="brand-empty">
+          没找到这个品牌，可以点上面的“选择图片”上传自定义图标
+        </view>
+      </scroll-view>
+      <view class="sheet-footer">
+        <view class="default-icon-btn" bindtap="onDefaultIconTap">使用分类默认图标</view>
+      </view>
+    </view>
+  </view>
+</view>

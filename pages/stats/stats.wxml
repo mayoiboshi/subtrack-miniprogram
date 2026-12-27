@@ -1,0 +1,86 @@
+<view class="page">
+  <block wx:if="{{hasData}}">
+    <view class="overview card">
+      <view class="overview-label">每月平均要为订阅花掉</view>
+      <view class="overview-amount">
+        <text class="overview-yen">¥</text>
+        <text class="overview-num">{{monthlyText}}</text>
+      </view>
+      <view class="overview-metrics">
+        <view class="overview-metric">
+          <view class="overview-metric-label">年度预计</view>
+          <view class="overview-metric-value">¥{{annualText}}</view>
+        </view>
+        <view class="overview-metric">
+          <view class="overview-metric-label">每项月均（周期）</view>
+          <view class="overview-metric-value">{{avgText}}</view>
+        </view>
+        <view class="overview-metric">
+          <view class="overview-metric-label">订阅总数</view>
+          <view class="overview-metric-value">{{count}} 个</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="section-head">
+      <text class="section-title">分类占比</text>
+      <text class="section-sub">按月均成本</text>
+    </view>
+    <view class="breakdown card">
+      <view class="breakdown-row tone-{{item.tone}}" wx:for="{{categories}}" wx:key="value">
+        <view class="breakdown-top">
+          <view class="breakdown-left">
+            <view class="breakdown-icon">{{item.icon}}</view>
+            <text class="breakdown-name">{{item.label}}</text>
+          </view>
+          <view class="breakdown-right">
+            <text class="breakdown-amount">¥{{item.monthlyText}}</text>
+            <text class="breakdown-percent">{{item.percentText}}%</text>
+          </view>
+        </view>
+        <view class="bar-track">
+          <view class="bar-fill" style="width: {{item.barWidth}}%;"></view>
+        </view>
+      </view>
+      <view wx:if="{{categories.length === 0}}" class="breakdown-empty">暂无可统计的周期性支出</view>
+    </view>
+
+    <view class="section-head">
+      <text class="section-title">月均花费 Top 5</text>
+      <text class="section-sub">点击可编辑</text>
+    </view>
+    <view class="ranking card">
+      <view
+        class="ranking-row tone-{{item.category}}"
+        wx:for="{{ranking}}"
+        wx:key="id"
+        bindtap="goEdit"
+        data-id="{{item.id}}"
+      >
+        <view class="rank-num {{item.rank <= 3 ? 'top' : ''}}">{{item.rank}}</view>
+        <view class="rank-icon">
+          <image wx:if="{{item.iconType === 'image'}}" class="rank-icon-img" src="{{item.iconSrc}}" mode="aspectFill" />
+          <text wx:else>{{item.iconEmoji}}</text>
+        </view>
+        <view class="rank-main">
+          <view class="rank-name">{{item.name}}</view>
+          <view class="rank-period">{{item.periodText}}</view>
+        </view>
+        <view class="rank-monthly">{{item.monthlyText}}<text class="rank-unit">/月</text></view>
+      </view>
+      <view wx:if="{{ranking.length === 0}}" class="breakdown-empty">还没有周期性订阅</view>
+    </view>
+
+    <view class="tip card">
+      <view class="tip-emoji">💡</view>
+      <view class="tip-text">月均 = 常规周期价折合人民币 ÷ 周期月数。年付按 12 个月摊分，一次性支出不计入月均。</view>
+    </view>
+  </block>
+
+  <view wx:else class="empty-state">
+    <view class="empty-emoji">📊</view>
+    <view class="empty-title">还没有可统计的数据</view>
+    <view class="empty-desc">添加几笔订阅后，这里会显示月均成本、分类占比和花费排行</view>
+    <button class="empty-btn" bindtap="goAdd">去添加第一笔</button>
+  </view>
+</view>

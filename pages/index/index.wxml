@@ -1,0 +1,135 @@
+<view class="page">
+  <view class="hero">
+    <view class="hero-glow"></view>
+    <view class="hero-glow-small"></view>
+    <view class="hero-top">
+      <view>
+        <view class="hero-label">月均支出</view>
+        <view class="hero-amount">
+          <text class="hero-yen">¥</text>
+          <text class="hero-num">{{summary.monthlyTotalText}}</text>
+        </view>
+      </view>
+      <view class="hero-count">{{summary.count}} 个订阅</view>
+    </view>
+    <view class="hero-line"></view>
+    <view class="hero-metrics">
+      <view class="hero-metric">
+        <view class="metric-label">年度预计</view>
+        <view class="metric-value">¥{{summary.annualTotalText}}</view>
+      </view>
+      <view class="hero-metric">
+        <view class="metric-label">30 天内续费</view>
+        <view class="metric-value">{{summary.upcomingCount}} 笔</view>
+      </view>
+      <view class="hero-metric">
+        <view class="metric-label">7 天内到期</view>
+        <view class="metric-value {{summary.dueSoonCount > 0 ? 'is-warn' : ''}}">{{summary.dueSoonCount}} 笔</view>
+      </view>
+    </view>
+  </view>
+
+  <block wx:if="{{hasAny}}">
+    <view class="section-head">
+      <text class="section-title">即将续费</text>
+      <text class="section-sub">未来 30 天</text>
+    </view>
+
+    <scroll-view
+      wx:if="{{upcoming.length}}"
+      scroll-x
+      enhanced
+      enable-flex
+      show-scrollbar="{{false}}"
+      class="upcoming-scroll"
+    >
+      <view class="upcoming-row">
+        <view
+          class="up-card"
+          wx:for="{{upcoming}}"
+          wx:key="id"
+          bindtap="goEdit"
+          data-id="{{item.id}}"
+        >
+          <view class="up-top">
+            <view class="up-icon tone-{{item.tone}}">
+              <image wx:if="{{item.iconType === 'image'}}" class="up-icon-img" src="{{item.iconSrc}}" mode="aspectFill" />
+              <text wx:else class="up-icon-emoji">{{item.iconEmoji}}</text>
+            </view>
+            <view class="up-days {{item.urgent ? 'urgent' : ''}} {{item.trialActive ? 'is-trial' : ''}}">{{item.daysText}}</view>
+          </view>
+          <view class="up-name">{{item.name}}</view>
+          <view class="up-cycle">{{item.cycleText}}</view>
+          <view class="up-bottom">
+            <text class="up-date">{{item.dateText}}</text>
+            <text class="up-amount">{{item.amountText}}</text>
+          </view>
+        </view>
+      </view>
+    </scroll-view>
+    <view wx:else class="no-upcoming card">
+      <text class="no-upcoming-emoji">🍃</text>
+      <view>
+        <view class="no-upcoming-title">未来 30 天没有待续费项目</view>
+        <view class="no-upcoming-desc">可以安心一阵子</view>
+      </view>
+    </view>
+
+    <view class="section-head">
+      <text class="section-title">全部订阅</text>
+      <text class="section-sub">共 {{summary.count}} 个</text>
+    </view>
+
+    <scroll-view scroll-x enhanced enable-flex show-scrollbar="{{false}}" class="filter-scroll">
+      <view class="filter-row">
+        <view
+          wx:for="{{categories}}"
+          wx:key="value"
+          class="filter-chip {{activeCategory === item.value ? 'active' : ''}}"
+          bindtap="onCategoryTap"
+          data-value="{{item.value}}"
+        >
+          <text class="filter-icon">{{item.icon}}</text>
+          <text>{{item.label}}</text>
+        </view>
+      </view>
+    </scroll-view>
+
+    <view wx:if="{{filtered.length === 0}}" class="filter-empty">这个分类下还没有订阅</view>
+    <view wx:else class="sub-list">
+      <view
+        class="sub-row card"
+        wx:for="{{filtered}}"
+        wx:key="id"
+        bindtap="goEdit"
+        data-id="{{item.id}}"
+      >
+        <view class="sub-icon tone-{{item.tone}}">
+          <image wx:if="{{item.iconType === 'image'}}" class="sub-icon-img" src="{{item.iconSrc}}" mode="aspectFill" />
+          <text wx:else class="sub-icon-emoji">{{item.iconEmoji}}</text>
+        </view>
+        <view class="sub-main">
+          <view class="sub-name-line">
+            <text class="sub-name">{{item.name}}</text>
+            <text wx:if="{{item.dueTag}}" class="due-tag">{{item.dueTag}}</text>
+          </view>
+          <view class="sub-meta">{{item.meta}}</view>
+        </view>
+        <view class="sub-right">
+          <view class="sub-amount">{{item.amountText}}</view>
+          <view class="sub-monthly">{{item.monthlyText}}</view>
+        </view>
+      </view>
+    </view>
+  </block>
+
+  <view wx:else class="empty-state">
+    <view class="empty-emoji">🧾</view>
+    <view class="empty-title">还没有订阅</view>
+    <view class="empty-desc">点下面的按钮，记下第一笔订阅</view>
+  </view>
+
+  <view class="add-bar">
+    <button class="add-btn" bindtap="goAdd">＋ 添加订阅</button>
+  </view>
+</view>

@@ -1,0 +1,72 @@
+<view class="page">
+  <view class="calendar-card card">
+    <view class="cal-head">
+      <view class="cal-head-main">
+        <view class="cal-title">{{calendarTitle}}</view>
+        <view class="cal-sub">{{calendarSub}}</view>
+      </view>
+      <view class="cal-nav">
+        <view class="cal-arrow" aria-label="上个月" bindtap="goPrevMonth" hover-class="cal-arrow-hover">‹</view>
+        <view class="cal-arrow" aria-label="下个月" bindtap="goNextMonth" hover-class="cal-arrow-hover">›</view>
+      </view>
+    </view>
+
+    <view class="cal-week">
+      <text wx:for="{{calendarWeekdays}}" wx:key="*this" class="cal-week-day">{{item}}</text>
+    </view>
+
+    <view class="cal-grid">
+      <view
+        wx:for="{{calendarCells}}"
+        wx:key="key"
+        bindtap="showDay"
+        data-date="{{item.date}}"
+        class="cal-cell {{item.blank ? 'is-blank' : ''}} {{item.isToday ? 'is-today' : ''}}"
+      >
+        <block wx:if="{{!item.blank}}">
+          <view class="cal-day-line">
+            <text class="cal-day">{{item.day}}</text>
+          </view>
+          <view class="cal-events">
+            <view
+              wx:for="{{item.events}}"
+              wx:for-item="ev"
+              wx:key="id"
+              class="cal-event {{ev.pillClass}} {{ev.trialFirstCharge || ev.trialCharge ? 'is-trial' : ''}}"
+              catchtap="goEdit"
+              data-id="{{ev.id}}"
+            >
+              <text class="cal-event-text">{{ev.label}}</text>
+            </view>
+            <view wx:if="{{item.moreCount > 0}}" class="cal-more">+{{item.moreCount}}</view>
+          </view>
+        </block>
+      </view>
+    </view>
+
+    <view class="cal-foot">
+      <text class="cal-foot-text">{{calendarEventCount > 0 ? '按订阅时区显示。点日期看明细，点条目编辑' : '添加带开始日期的订阅后，会自动出现在这里'}}</text>
+      <text wx:if="{{!calendarIsCurrent}}" class="cal-back-today" bindtap="goCurrentMonth">回到本月</text>
+    </view>
+  </view>
+
+  <block wx:if="{{selectedDate}}">
+    <view class="day-mask" bindtap="closeDay"></view>
+    <view class="day-sheet">
+      <view class="day-head">
+        <text class="cal-title">{{selectedDate}} · {{selectedEvents.length}} 笔</text>
+        <button class="day-close" bindtap="closeDay">关闭</button>
+      </view>
+      <scroll-view scroll-y class="day-list">
+        <view wx:for="{{selectedEvents}}" wx:key="id" class="day-row ev-{{item.tone}}" bindtap="goEdit" data-id="{{item.id}}">
+          <view class="day-dot"></view>
+          <view class="cal-head-main">
+            <view class="day-name">{{item.name}}</view>
+            <view class="day-meta">{{item.trialCharge ? '试用扣费' : item.trialFirstCharge ? '首次常规扣费' : item.scheduleLabel}} · {{item.timeText}} {{item.timeZone}}</view>
+          </view>
+          <text class="day-amount">{{item.amountText}}</text>
+        </view>
+      </scroll-view>
+    </view>
+  </block>
+</view>

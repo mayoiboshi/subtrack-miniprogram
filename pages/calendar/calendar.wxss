@@ -1,0 +1,237 @@
+.page {
+  padding: 24rpx 32rpx 80rpx;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* 月维度续费日历 */
+.calendar-card {
+  padding: 28rpx 20rpx 22rpx;
+  border-radius: 32rpx;
+}
+
+.cal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10rpx 18rpx;
+}
+
+.cal-head-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.cal-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: var(--text-1);
+  letter-spacing: 0.5rpx;
+}
+
+.cal-sub {
+  margin-top: 4rpx;
+  font-size: 22rpx;
+  color: var(--text-3);
+}
+
+.cal-nav {
+  flex: none;
+  display: flex;
+}
+
+.cal-arrow {
+  width: 80rpx;
+  height: 80rpx;
+  line-height: 74rpx;
+  margin-left: 12rpx;
+  text-align: center;
+  border-radius: 50%;
+  background: var(--field-bg);
+  color: var(--text-2);
+  font-size: 42rpx;
+  font-weight: 500;
+}
+
+.cal-arrow-hover {
+  background: var(--primary-soft);
+  color: var(--primary-ink);
+}
+
+.cal-week {
+  display: flex;
+  padding: 4rpx 0 10rpx;
+}
+
+.cal-week-day {
+  width: 14.2857%;
+  text-align: center;
+  font-size: 21rpx;
+  color: var(--text-3);
+}
+
+.cal-grid {
+  display: flex;
+  flex-wrap: wrap;
+  overflow: hidden;
+  border-top: 1rpx solid var(--line);
+  border-left: 1rpx solid var(--line);
+  border-radius: 20rpx;
+}
+
+.cal-cell {
+  width: 14.2857%;
+  min-height: 116rpx;
+  padding: 8rpx 4rpx 6rpx;
+  border-right: 1rpx solid var(--line);
+  border-bottom: 1rpx solid var(--line);
+  background: var(--card);
+}
+
+.cal-cell.is-blank {
+  background: var(--card-2);
+}
+
+.cal-day-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36rpx;
+}
+
+.cal-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36rpx;
+  height: 36rpx;
+  border-radius: 50%;
+  font-size: 22rpx;
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+.cal-cell.is-today .cal-day {
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.cal-events {
+  display: flex;
+  flex-direction: column;
+  margin-top: 4rpx;
+}
+
+.cal-event {
+  display: flex;
+  align-items: center;
+  height: 30rpx;
+  margin-top: 4rpx;
+  padding: 0 5rpx;
+  border-radius: 8rpx;
+  background: var(--tone-soft);
+  overflow: hidden;
+}
+
+.cal-event.is-trial {
+  border: 1rpx dashed var(--tone);
+}
+
+.cal-event-text {
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 20rpx;
+  line-height: 30rpx;
+  font-weight: 600;
+  color: var(--tone-ink);
+  letter-spacing: -0.4rpx;
+}
+
+.cal-more {
+  font-size: 22rpx;
+  line-height: 36rpx;
+  text-align: center;
+  font-weight: 600;
+  color: var(--primary-ink);
+  background: var(--primary-soft);
+  border-radius: 8rpx;
+  margin-top: 4rpx;
+}
+
+.cal-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18rpx 8rpx 0;
+}
+
+.cal-foot-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 21rpx;
+  color: var(--text-3);
+}
+
+.cal-back-today {
+  flex: none;
+  margin-left: 16rpx;
+  font-size: 22rpx;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.day-mask {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--mask);
+  z-index: 10;
+}
+
+.day-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 11;
+  background: var(--card);
+  border-radius: 36rpx 36rpx 0 0;
+  padding: 16rpx 32rpx calc(32rpx + env(safe-area-inset-bottom));
+}
+
+.day-head, .day-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.day-close {
+  margin: 0;
+  padding: 0 16rpx;
+  line-height: 88rpx;
+  font-size: 28rpx;
+  background: transparent;
+  color: var(--primary-ink);
+}
+
+.day-close::after { border: 0; }
+.day-list { max-height: 60vh; }
+.day-row { padding: 24rpx 0; border-top: 1rpx solid var(--line); }
+.day-row:active { background: var(--field-bg); }
+.day-dot {
+  flex: none;
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+  background: var(--tone);
+  margin-right: 20rpx;
+}
+
+.day-name, .day-amount { font-size: 30rpx; font-weight: 600; word-break: break-all; }
+.day-meta { color: var(--text-2); font-size: 24rpx; word-break: break-all; }
+.day-amount { margin-left: 16rpx; max-width: 42%; text-align: right; }
