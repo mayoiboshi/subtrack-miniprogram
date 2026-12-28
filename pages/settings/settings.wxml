@@ -77,5 +77,19 @@
     </view>
   </view>
 
+  <view class="group card license-card">
+    <view class="row row-last" bindtap="toggleLicenses" hover-class="row-hover">
+      <view class="row-main">
+        <view class="row-title">图标来源与许可</view>
+        <view class="row-sub">Lobe Icons、Simple Icons、Dashboard Icons</view>
+      </view>
+      <text class="arrow">{{licenseText ? '−' : '＋'}}</text>
+    </view>
+    <view wx:if="{{licenseText}}" class="license-panel">
+      <view class="info-text">品牌图标仅用于识别服务，权利归各自权利人。部分素材来自品牌官网及应用商店。图标已转换为本地 PNG，部分单色标志使用品牌色。</view>
+      <scroll-view scroll-y class="license-scroll"><text selectable>{{licenseText}}</text></scroll-view>
+    </view>
+  </view>
+
   <view class="footer-text">月费小账本 · 只做续费提醒与花费统计</view>
 </view>

@@ -508,7 +508,7 @@ test('我的页：导出、导入校验、恢复示例与清空', () => {
   const backup = JSON.parse(harness.clipboard);
   assert.equal(backup.app, '月费小账本');
   assert.equal(backup.schemaVersion, 2);
-  assert.equal(page.data.version, '1.5.0');
+  assert.equal(page.data.version, '1.6.0');
   assert.equal(backup.subscriptions.length, 6);
   assert.ok(!Number.isNaN(Date.parse(backup.exportedAt)));
 
@@ -1134,7 +1134,7 @@ test('备份导出新字段：schemaVersion 2 保留 startAt、timeZone、trialP
   );
   const page = loadPage('../pages/settings/settings');
   page.onShow();
-  assert.equal(page.data.version, '1.5.0');
+  assert.equal(page.data.version, '1.6.0');
   page.onExport();
   const backup = JSON.parse(harness.clipboard);
   assert.equal(backup.schemaVersion, 2);
@@ -1265,4 +1265,38 @@ test('首页即将续费保留自定义间隔，不回退为每月', () => {
   const page = loadPage('../pages/index/index');
   page.onShow();
   assert.equal(page.data.upcoming[0].cycleText, '自动续费 · 每14天');
+});
+
+test('图标库优先当前分类，支持其他会员，手选默认图标保存及恢复后不被替换', () => {
+  const page = loadPage('../pages/edit/edit');
+  page.onLoad({});
+  page.onNameInput(inputEvent('京东 PLUS'));
+  page.onAmountInput(inputEvent('99'));
+  assert.equal(page.data.form.iconId, 'jd');
+  page.onCategoryTap(tapEvent('music'));
+  page.openIconSheet();
+  assert.equal(page.data.filteredBrands[0].category, 'music');
+  assert.equal(page.data.filteredBrands.length, page.data.brandCount);
+  assert.ok(page.data.iconCategories.some((c) => c.value === 'other'));
+  page.onIconCategoryTap(tapEvent('other'));
+  page.onBrandSearch(inputEvent('88vip'));
+  assert.deepEqual(page.data.filteredBrands.map((b) => b.id), ['taobao']);
+  page.onDefaultIconTap();
+  page.onNameInput(inputEvent('网易云音乐'));
+  page.onSave();
+  assert.equal(store.getAll()[0].iconId, '');
+  assert.ok(store.replaceAll(store.getAll()).ok);
+  assert.equal(store.getAll()[0].iconId, '');
+});
+
+test('离线许可证可展开收起，正文与打包排除目录中的上游声明一致', () => {
+  const page = loadPage('../pages/settings/settings');
+  page.toggleLicenses();
+  const fs = require('node:fs');
+  const dir = require('node:path').join(__dirname, '../scripts/licenses');
+  for (const name of fs.readdirSync(dir).filter((n) => /\.(txt|md)$/.test(n))) {
+    assert.ok(page.data.licenseText.includes(fs.readFileSync(dir + '/' + name, 'utf8').trim()));
+  }
+  page.toggleLicenses();
+  assert.equal(page.data.licenseText, '');
 });

@@ -175,3 +175,13 @@
   color: var(--text-4);
   letter-spacing: 1rpx;
 }
+
+.license-card { margin-top: 24rpx; }
+.license-panel { padding-bottom: 28rpx; }
+.license-scroll {
+  height: 40vh;
+  margin-top: 20rpx;
+  font-size: 24rpx;
+  color: var(--text-2);
+  word-break: break-word;
+}

@@ -4,7 +4,8 @@ const readSubscriptions = require('../../utils/readSubscriptions');
 Page({
   data: {
     count: 0,
-    version: '1.5.0',
+    licenseText: '',
+    version: '1.6.0',
   },
 
   onShow() {
@@ -14,6 +15,10 @@ Page({
   refresh() {
     const subs = readSubscriptions();
     if (subs) this.setData({ count: subs.length });
+  },
+
+  toggleLicenses() {
+    this.setData({ licenseText: this.data.licenseText ? '' : require('../../utils/brandLicenses') });
   },
 
   onExport() {

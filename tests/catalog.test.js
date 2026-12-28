@@ -7,7 +7,7 @@ const C = require('../utils/catalog');
 const ROOT = path.resolve(__dirname, '..');
 
 test('品牌图标目录：数量、分类、唯一 id 与 128×128 轻量 PNG 资源全部齐全', () => {
-  assert.ok(C.BRAND_ICONS.length >= 40);
+  assert.ok(C.BRAND_ICONS.length >= 150);
   const ids = new Set();
   const categories = new Set();
   C.BRAND_ICONS.forEach((brand) => {
@@ -24,7 +24,7 @@ test('品牌图标目录：数量、分类、唯一 id 与 128×128 轻量 PNG �
     assert.equal(buffer.readUInt32BE(20), 128, brand.id + ' 高度不是 128');
     assert.ok(buffer.length <= 4 * 1024, brand.id + ' 超过 4KB');
   });
-  ['ai', 'video', 'music', 'cloud', 'software', 'reading'].forEach((category) => {
+  ['ai', 'video', 'music', 'cloud', 'software', 'reading', 'other'].forEach((category) => {
     assert.ok(categories.has(category), '缺少分类 ' + category);
   });
   assert.equal(C.getBrand('openai').name, 'ChatGPT');
@@ -127,4 +127,75 @@ test('旧数据迁移：已保存的订阅没有图标字段时按名称自动�
     ).iconId,
     'custom'
   );
+});
+
+test('品牌目录、来源、PNG 和公开清单一一对应，锁定文件内容', () => {
+  const { createHash } = require('node:crypto');
+  const sources = require('../scripts/brand-sources.json');
+  const ids = C.BRAND_ICONS.map((b) => b.id).sort();
+  const dir = path.join(ROOT, 'assets/brands');
+  const doc = fs.readFileSync(path.join(ROOT, 'BRAND_SOURCES.md'), 'utf8');
+  const records = [...doc.matchAll(/^\| `([\w-]+)\.png` \|/gm)].map((m) => m[1]);
+  assert.deepEqual(records.sort(), ids);
+  assert.deepEqual(Object.keys(sources).sort(), ids);
+  assert.deepEqual(fs.readdirSync(dir).filter((f) => f.endsWith('.png')).sort(),
+    ids.map((id) => id + '.png').sort());
+  const hashes = new Set();
+  let bytes = 0;
+  for (const { id, name } of C.BRAND_ICONS) {
+    const file = fs.readFileSync(path.join(dir, id + '.png'));
+    const source = sources[id];
+    const hash = createHash('sha256').update(file).digest('hex');
+    assert.equal(source.png, hash, id);
+    assert.ok(!hashes.has(hash), id + ' 使用了重复图标');
+    hashes.add(hash);
+    assert.match(source.url, /^https:\/\//);
+    if (source.provider !== '保留素材') assert.match(source.raw, /^[a-f0-9]{64}$/);
+    assert.ok(doc.includes('| `' + id + '.png` | ' + name + ' | [' + source.provider +
+      '](' + (source.page || source.url) + ') | ' + file.length + ' |'), id);
+    bytes += file.length;
+  }
+  assert.ok(doc.includes('合计：' + ids.length + ' 张，' + bytes + ' 字节'));
+});
+
+test('保留旧版全部 ID 与路径，四个活动版不能回流', () => {
+  const legacy = 'openai claude gemini midjourney perplexity kimi doubao deepseek microsoft365 tencent-video iqiyi youku bilibili mango-tv netflix youtube disneyplus prime-video qq-music netease-music apple-music spotify kugou soundcloud baidu-netdisk aliyun-drive quark icloud google-one onedrive notion adobe canva figma github wps 1password wechat-read zhihu dedao kindle';
+  for (const id of legacy.split(' ')) {
+    assert.equal(C.getIconView(id).src, '/assets/brands/' + id + '.png');
+  }
+  const sources = require('../scripts/brand-sources.json');
+  for (const id of ['bilibili', 'netease-music', 'tencent-video', 'mango-tv']) {
+    assert.ok(['官网', 'Simple Icons', 'Lobe Icons'].includes(sources[id].provider));
+  }
+});
+
+test('每个品牌及明确别名都能独立识别，附加 VIP 不改变匹配', () => {
+  for (const brand of C.BRAND_ICONS) {
+    for (const word of [brand.name, ...(brand.keywords || [])]) {
+      for (const name of [word, word + ' VIP']) {
+        assert.equal(C.matchBrandByName(name)?.id, brand.id, name);
+      }
+    }
+  }
+});
+
+test('套餐、短词与集团名不会抢占自动识别，搜索仍可找到别名', () => {
+  const examples = {
+    '京东 PLUS': 'jd', '淘宝 VIP': 'taobao', 'QQ超级会员': 'qq',
+    'ＷＰＳ超级会员': 'wps', '腾讯会议': 'tencent-meeting', '家庭 Apple Music 年付': 'apple-music',
+    'YouTube Music Premium': 'youtube-music', 'Google Drive': 'google-drive',
+    'Apple One': 'apple-one', 'Apple TV+': 'apple-tv', 'Ｂ站漫画会员': 'bilibili-comics',
+    'GitHub Copilot Pro': 'github', '微软 Copilot': 'copilot', '激活 Google Drive Pro': 'google-drive',
+    'Dropbox Plus': 'dropbox', 'ＰＳ＋': 'playstation', 'ChatGPTPlus': 'openai',
+    '腾讯视频VIP': 'tencent-video', '百度文库': 'baidu-wenku', 'QQ音乐豪华绿钻': 'qq-music',
+  };
+  for (const [name, id] of Object.entries(examples)) assert.equal(C.matchBrandByName(name)?.id, id, name);
+  for (const name of ['VIP', 'PLUS', 'Premium', '会员', '超级会员', '腾讯', '百度', '微软',
+    'Google', '字节', 'ps', 'pr', '会员卡', '密码管理', 'notional', 'toolbox', 'Claude Gemini']) {
+    assert.equal(C.matchBrandByName(name), null, name);
+  }
+  assert.equal(C.getBrand('constructor'), null);
+  assert.ok(C.searchBrands('密码管理').some((b) => b.id === '1password'));
+  assert.ok(C.searchBrands('ＹｏｕＴｕｂｅ　Ｍｕｓｉｃ').some((b) => b.id === 'youtube-music'));
+  assert.ok(C.searchBrands('网盘存储').length >= 10);
 });

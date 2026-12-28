@@ -32,7 +32,7 @@ const EMPTY_FORM = {
 };
 
 const ICON_CATEGORIES = [{ value: 'all', label: '全部' }].concat(
-  S.CATEGORIES.filter((item) => item.value !== 'other').map((item) => ({
+  S.CATEGORIES.map((item) => ({
     value: item.value,
     label: item.label,
   }))
@@ -69,6 +69,7 @@ Page({
     iconTitle: '分类默认图标',
     iconSub: '点击选择品牌图标，或上传自己的图片',
     iconSheetOpen: false,
+    brandCount: C.BRAND_ICONS.length,
     iconCategories: ICON_CATEGORIES,
     iconCategory: 'all',
     iconQuery: '',
@@ -406,7 +407,7 @@ Page({
       } else {
         const brand = C.getBrand(form.iconId);
         title = brand ? brand.name : '品牌图标';
-        sub = '内置高清图标 · 点击更换';
+        sub = '内置品牌图标 · 点击更换';
       }
     }
     this.setData(
@@ -429,9 +430,14 @@ Page({
   },
 
   filterBrands(query, category) {
-    return C.searchBrands(query, category).map((brand) =>
-      Object.assign({}, brand, { src: '/' + brand.asset })
-    );
+    const brands = C.searchBrands(query, category);
+    if (!query.trim() && category === 'all') {
+      const current = this.data.form.category;
+      brands.sort((a, b) => Number(b.category === current) - Number(a.category === current));
+    }
+    return brands.map(({ id, name, asset, category }) => ({
+      id, name, category, src: '/' + asset,
+    }));
   },
 
   onBrandSearch(event) {

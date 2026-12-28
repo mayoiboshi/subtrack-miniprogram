@@ -20,7 +20,7 @@
     <view class="field">
       <view class="label-row">
         <text class="label">图标</text>
-        <text class="optional">内置品牌 · 自定义上传</text>
+        <text class="optional">{{brandCount}} 个品牌 · 自定义上传</text>
       </view>
       <view class="icon-picker" bindtap="openIconSheet" hover-class="icon-picker-hover">
         <view class="icon-preview">
@@ -328,14 +328,14 @@
     <view class="icon-sheet" catchtap="noop">
       <view class="sheet-handle"></view>
       <view class="sheet-head">
-        <text class="sheet-title">选择订阅图标</text>
+        <text class="sheet-title">选择订阅图标 · {{filteredBrands.length}}</text>
         <text class="sheet-close" bindtap="closeIconSheet">完成</text>
       </view>
       <view class="sheet-search">
         <text class="sheet-search-icon">⌕</text>
         <input
           class="sheet-search-input"
-          placeholder="搜索品牌，如 ChatGPT、QQ音乐"
+          placeholder="搜索品牌、别名或分类"
           placeholder-class="placeholder"
           value="{{iconQuery}}"
           confirm-type="search"

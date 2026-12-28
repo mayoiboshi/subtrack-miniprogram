@@ -17,7 +17,7 @@
 | 订阅（首页） | 月均支出、年度预计、30 天内续费笔数、7 天内到期笔数；即将续费横向卡片；7 个分类筛选；带品牌图标的订阅列表（周期金额、月均、下次续费日、试用到期提示） |
 | 日历（独立 tab，与首页并列） | **按月切换的续费月历**：上月 / 下月箭头、回到本月、今天高亮、续费条目分类配色、低价试用扣费与免费试用结束日区分标记、同日多条折叠，点日期或「+N」可查看全天明细；点击日历条目编辑对应订阅；下拉刷新；4 个底部菜单依次为「订阅 / 日历 / 统计 / 我的」 |
 | 添加 / 编辑 | 名称、分类、金额、**30 种币种（人民币 + 29 种外币）**；**外币按汇率自动折算人民币，金额只读、随原币和汇率重算，可手动更新汇率**；**开始日期 + 开始时间 + 22 个 IANA 时区（含 UTC）**；月付 / 季付 / 年付 / **自定义每 x 天、x 个月、x 年** / 一次性（买断/终身）；**免费或低价试用**（天数 + 试用价）；**微信支付 / 支付宝 / 银行卡 / Apple Pay / 云闪付 / 其他**付款方式；图标自动匹配与图标库；实时预览折合月均与下次扣费；编辑时可删除或添加到手机日历 |
-| 图标 | 输入名称自动匹配内置品牌；**41 个本地官方品牌图标**（取自各品牌官方 App Store 图标或官方标志），支持搜索、按分类筛选；可从相册或拍照**上传自定义图标**并自动保存在本地；没有品牌时回退到分类 Emoji |
+| 图标 | 输入名称自动匹配内置品牌；**150 个本地品牌图标**，支持搜索、按分类筛选；可从相册或拍照**上传自定义图标**并自动保存在本地；没有品牌时回退到分类 Emoji |
 | 统计 | 月均 / 年度预计 / 平均每项月均 / 订阅总数；分类占比进度条；带品牌图标的月均花费 Top 5；全局适配深色模式 |
 | 我的 | 导出备份到剪贴板、从剪贴板校验导入、恢复 6 条示例数据、清空全部；使用说明 |
 
@@ -59,12 +59,11 @@
 
 ## 品牌图标来源
 
-内置的 41 张品牌图标均取自各品牌方的官方素材，不是手绘近似图：
+内置 150 个品牌，全部使用本地 128×128 PNG，单张不超过 4 KiB。图标库只在维护时读取外部来源。小程序运行不访问图标服务。品牌、产品及其标志的权利归相应权利人所有。
 
-- 37 张来自对应品牌官方上架 App Store 的应用图标，通过 Apple iTunes Lookup API 获取 `artworkUrl512`；例如 ChatGPT 用 OpenAI 的 App、Claude 用 Anthropic 的 App、Kimi 用月之暗面的 App。
-- 4 张例外：Midjourney 用 Wikimedia Commons 托管的官方彩色徽标；Microsoft 365 用 Wikimedia Commons 的官方矢量标志；Adobe 用 adobe.com 官网 favicon；iCloud 用 icloud.com 官网 apple-touch-icon。
-- 所有图标统一居中、缩到 128×128、量化为 64 色以内索引 PNG（豆包 40 色），单张不超过 4 KB，41 张合计 90,975 字节。
-- 每一张的原始链接、开发者/来源、色数与压缩后大小见 [BRAND_SOURCES.md](BRAND_SOURCES.md)。图标仅用于帮助用户识别自己手动记录的订阅，商标权归各品牌方；部分 App Store 图标带官方季节活动横幅，品牌更新图标后需重新拉取。
+- 83 张来自 Lobe Icons、Simple Icons 和 Dashboard Icons，32 张来自官网或应用商店，另保留 35 张原有素材。来源与使用说明见 [BRAND_SOURCES.md](BRAND_SOURCES.md)，第三方许可也可在「我的 → 图标来源与许可」查看。
+- 输入名称时优先匹配完整产品名和明确别名，通用套餐词或同分歧义不会自动选图。手动搜索支持中英文、分类、全半角及搜索专用别名。选择「使用分类默认图标」后会保留选择。
+- 原 41 个图标 ID 和资产路径保持不变。历史记录不会被批量重新匹配，原先选错图标的记录可进入编辑页手动更换。
 
 ## 个人主体：能不能做、收不收费
 
@@ -125,8 +124,8 @@ subtrack-miniprogram/
 ├── sitemap.json                        页面索引配置
 ├── theme.json                          深色 / 浅色导航栏与 tabBar 主题
 ├── assets/tab-*.png                    81×81 tabBar 图标（8 张：订阅 / 日历 / 统计 / 我的，各含普通与选中态）
-├── assets/brands/*.png                 41 张 128×128 官方品牌图标（64 色以内索引 PNG，合计约 91KB）
-├── BRAND_SOURCES.md                    41 张官方图标的来源与原始链接（不打入上传包）
+├── assets/brands/*.png                 150 张 128×128 本地品牌图标
+├── BRAND_SOURCES.md                    各图标来源与链接（不打入上传包）
 ├── pages/
 │   ├── index/                          首页：月均、即将续费、分类筛选、订阅列表
 │   ├── calendar/                       日历：独立 tab 月历、月份切换、回到本月、点击条目编辑
@@ -137,11 +136,12 @@ subtrack-miniprogram/
 │   ├── subscriptions.js                纯函数：周期、日期、金额、汇率存储、校验、汇总、示例
 │   ├── timezone.js                     IANA 时区工具：墙上时间解析、偏移、跨日/月/年、夏令时处理
 │   ├── exchange.js                     外汇局中间价解析、备用接口、12 小时缓存、内置兜底与自动折算
+│   ├── brands.js                       品牌 ID、显示名称、分类、匹配词与搜索词
 │   ├── catalog.js                      品牌图标目录、名称匹配、搜索与图标回退
 │   ├── readSubscriptions.js            处理页面读取失败，保留已有视图
 │   └── store.js                        本地缓存读写、导入导出校验
 ├── scripts/make_icons.py               重新生成 tabBar 图标（纯 Python 标准库）
-├── scripts/fetch_brand_icons.py        下载官方图标并压缩到 128×128、≤4 KB，同时重写来源清单
+├── scripts/fetch_brand_icons.cjs       校验来源并生成待审图标
 └── tests/
     ├── subscriptions.test.js           周期 / 日期 / 金额 / 汇率规范化 / 校验 / 汇总
     ├── exchange.test.js                汇率解析、缓存、实时请求、失败兜底与折算
@@ -163,13 +163,19 @@ node --test tests/
 
 正式使用前请确认 `request` 合法域名已同时包含 `https://www.safe.gov.cn` 与 `https://api.frankfurter.dev`（后者是 BRL、INR、IDR 等 8 种外币的唯一实时来源）。
 
-重新拉取官方品牌图标（需要联网和 Pillow，同时会重写 `BRAND_SOURCES.md`）：
+### 维护图标
 
-```bash
-python3 scripts/make_icons.py
-pip3 install Pillow
-python3 scripts/fetch_brand_icons.py
+仅重建候选图需要额外依赖。以下示例从小程序目录运行，适用于 macOS、Node 22.12 以上，使用 curl 和系统 sips。依赖和候选图均放在项目目录外。
+
+```sh
+tools=$(mktemp -d)
+npm install --prefix "$tools" --ignore-scripts sharp@0.35.6 simple-icons@16.41.0 @lobehub/icons-static-svg@1.107.0
+NODE_PATH="$tools/node_modules" node scripts/fetch_brand_icons.cjs "$tools/review" bilibili netease-music tencent-video mango-tv
 ```
+
+省略最后的品牌 ID 可检查全部。脚本只创建新目录，拒绝复用旧目录。保留素材直接核验随库 PNG。其他素材先核对原文件 SHA-256，再转换并核对成品。应用商店 JPEG 若仅元数据变化，可通过原尺寸与全部像素校验。上游内容变动时只保留待审原件，不覆盖正式图标。不同平台的编码结果可能不同。
+
+新增或换图时，先检查来源和使用条件，再比对明暗背景下的预览，排除活动字样、联名、折扣、特殊装饰。确认后同步维护 `utils/brands.js`、`assets/brands/`、`scripts/brand-sources.json` 和 `BRAND_SOURCES.md`，运行全套测试。不要复用已有 ID 表示另一项服务。
 
 ## 真机验收清单
 

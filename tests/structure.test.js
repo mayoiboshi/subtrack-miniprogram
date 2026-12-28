@@ -99,9 +99,8 @@ test('app.json 声明的页面与 tabBar 文件齐全', () => {
   assert.ok(project.packOptions.ignore.some((entry) => entry.value === 'BRAND_SOURCES.md'));
   assert.ok(fs.existsSync(path.join(ROOT, 'scripts/fetch_brand_icons.py')));
   assert.ok(!fs.existsSync(path.join(ROOT, 'scripts/make_brand_icons.py')));
-  const sources = read('BRAND_SOURCES.md');
-  assert.equal((sources.match(/^\| `[^`]+\.png` \|/gm) || []).length, 41);
-  assert.match(sources, /合计：41 张，90975 字节/);
+  assert.ok(fs.existsSync(path.join(ROOT, 'scripts/fetch_brand_icons.cjs')));
+  assert.ok(project.packOptions.ignore.some((entry) => entry.value === 'scripts'));
   JSON.parse(read('sitemap.json'));
 });
 

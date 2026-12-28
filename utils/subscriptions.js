@@ -848,7 +848,8 @@ function normalizeSubscription(input, existing, now) {
   const rawIconPath =
     typeof data.customIconPath === 'string' ? data.customIconPath.trim() : '';
   const name = String(data.name || '').trim();
-  const matchedBrand = name ? matchBrandByName(name) : null;
+  // 空字符串是用户选择的分类图标。只给没有图标字段的旧数据自动补图。
+  const matchedBrand = data.iconId === undefined && name ? matchBrandByName(name) : null;
   const iconId =
     rawIconId === 'custom' && rawIconPath
       ? 'custom'

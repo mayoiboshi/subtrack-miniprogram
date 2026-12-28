@@ -1,0 +1,955 @@
+{
+  "openai": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/chatgpt/id6448311069?uo=4",
+    "png": "814adfdc8294b877b18751fed1474cd024b2b0c9fd95dc366d1e582884ea918c"
+  },
+  "claude": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=4",
+    "png": "0a154d8c4dfe9eff4510b7584825124dc06e31aa2482bf3845b4a65247840f2c"
+  },
+  "gemini": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4",
+    "png": "72057bf42309a59c37baa328f0dd55e4ed4bf0e3536cd3e5534de7c6b2c2adf9"
+  },
+  "midjourney": {
+    "provider": "保留素材",
+    "url": "https://commons.wikimedia.org/wiki/File:Midjourney_Emblem_(in-colour).png",
+    "png": "0312217cc4bb8864dc5dffaffb52488e353f7877c41bf00b24712a84f04d4044"
+  },
+  "perplexity": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/perplexity-ai-agent-search/id1668000334?uo=4",
+    "png": "e37d7a9abdede60b9f4aa48de93cba3000bfafd5e31f6bbf9611e827c4466740"
+  },
+  "kimi": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/kimi-color.svg",
+    "raw": "0bdb95375d7c6e90a1850e91cd36770da2bc98fa33ec2d783f4a8fed027da85f",
+    "png": "146fcd679d793017bd34ad880b62b95906c85b4f52ba114003faf88c9b51d8b2"
+  },
+  "doubao": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/doubao-color.svg",
+    "raw": "3cd31ba03ae44b8c29561597a3b863809efecb13fcdfd08407a086df86a69b55",
+    "png": "5a8f0a5e698ddb7bd3273edcd02f004fccc2d349ee1b16e71433583bc3b29d92"
+  },
+  "deepseek": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/cn/app/deepseek-ai-%E6%99%BA%E8%83%BD%E5%8A%A9%E6%89%8B/id6737597349?uo=4",
+    "png": "5403e17c3f54868e4ab8cd49411b06d074480fa5b909d7c45aef8aaa343871a0"
+  },
+  "microsoft365": {
+    "provider": "保留素材",
+    "url": "https://commons.wikimedia.org/wiki/File:Microsoft_365_(2022).svg",
+    "png": "12e559c6c1bac7b81aa062d1a98879f6ed64e01c56b118afc7a80c322c77190c"
+  },
+  "tencent-video": {
+    "provider": "官网",
+    "url": "https://vfiles.gtimg.cn/wuji_dashboard/xy/starter/4ea79867.png",
+    "raw": "57b1ee68d9469ea82f1cc4f4de01881f632c584be31b1dc4a4f7cb8ad3214367",
+    "png": "65893b8d7ceae17044dcf856ea0c10e2b9ffd932235679b6a274d37d11f94516"
+  },
+  "iqiyi": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/cn/app/%E7%88%B1%E5%A5%87%E8%89%BA-%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-%E6%88%90%E6%AF%85%E9%A2%86%E8%A1%94%E5%85%A8%E7%BD%91%E7%8B%AC%E6%92%AD/id393765873?uo=4",
+    "png": "94945de201596ab893636ada11727c3c4b9f49672c5a390ed5e91684ebc4027c"
+  },
+  "youku": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/cn/app/%E4%BC%98%E9%85%B7%E8%A7%86%E9%A2%91-%E7%96%BE%E9%A3%8E%E5%8A%B2%E8%8D%89-%E5%85%A8%E7%BD%91%E7%8B%AC%E6%92%AD/id336141475?uo=4",
+    "png": "be5705068a26af2178b6b5465086666b396122bf063d394a3683961924f26b4b"
+  },
+  "bilibili": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/bilibili-color.svg",
+    "raw": "daab1fb9ba8466de6178020db2ee7ef9fd6a01895ce383fa1c79269cc97288ff",
+    "png": "c75636cf6613af872e011ec5839d33a0de87580d9c9761f10ac89587790d9599"
+  },
+  "mango-tv": {
+    "provider": "官网",
+    "url": "https://static.hitv.com/pc/icons/icon_64x64.1b7ca7.png",
+    "raw": "5f6fe02e92a60a70281a94c8436668744b2782790ae39b99e9f3c5fa1a3a44d2",
+    "png": "805284eb4a029d78c3b9cb2aaadf80543318affe317ccebad295924c3008d40b"
+  },
+  "netflix": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/netflix/id363590051?uo=4",
+    "png": "c644a12e72190a4b3826e2d094851705a8945a15b5f16bb3689cb0d8715f801a"
+  },
+  "youtube": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/youtube/id544007664?uo=4",
+    "png": "a727505b4b20b34df7a1100beb4038aef188ae05e6f43f899ba7e381b43dfd11"
+  },
+  "disneyplus": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/disney/id1446075923?uo=4",
+    "png": "0cf720e8dd289fe16b2ff1b3d5991224fa501b9b24da257ffbd00ad65fa1652d"
+  },
+  "prime-video": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333?uo=4",
+    "png": "011a8bb313f4a37f0266969110d10d22b607f50f8437e306de0c51853c1a9ed2"
+  },
+  "qq-music": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/cn/app/qq%E9%9F%B3%E4%B9%90-%E5%90%AC%E6%88%91%E6%83%B3%E5%90%AC/id414603431?uo=4",
+    "png": "7917e6d322adb6957a4c4793a83a5f9466661aa4d2c470f906c14d2c81159982"
+  },
+  "netease-music": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/neteasecloudmusic.svg",
+    "color": "D43C33",
+    "raw": "196b802a78e9e4645578ffd797577b853f3a700da0481f49d15f0d6b20ae60ed",
+    "png": "6faa6bdd2cf896500f2bc5ded4427ab805b841d3b222b1328a1486c1778acc56"
+  },
+  "apple-music": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/apple-music/id1108187390?uo=4",
+    "png": "d6c414b7603120b8730909950edfd33912c849aaa02fd61a3e76c752d7da22c5"
+  },
+  "spotify": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4",
+    "png": "e9d968a96e0ec9d4b6a4d6a714ffd8e60518c5ffebff36a394fbeafdd8e90f46"
+  },
+  "kugou": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/cn/app/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90-%E5%B0%B1%E6%98%AF%E6%AD%8C%E5%A4%9A/id472208016?uo=4",
+    "png": "6890a8084e9c1cbe0b24c2b5b02a3668570c5458eb9df0cb876ae17c7b7723f6"
+  },
+  "soundcloud": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/soundcloud-discover-new-music/id336353151?uo=4",
+    "png": "7933b5249602e03c3b3d87d081cc2fc7c7bd9f5f3e8104ca7140bc5f40270862"
+  },
+  "baidu-netdisk": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/id547166701?uo=4",
+    "png": "f6f0de5bc66eb4e49c240b8371a467beb0440e59d958e47b5f66a3742548c3ae"
+  },
+  "aliyun-drive": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/cn/app/%E9%98%BF%E9%87%8C%E4%BA%91%E7%9B%98/id1494661473?uo=4",
+    "png": "ab461e494711a1344d35f006e68bf9b240f6726bfda3163cf2b09d3175abc401"
+  },
+  "quark": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/cn/app/%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98-live%E5%9B%BE%E6%97%A0%E6%8D%9F-%E6%9E%81%E9%80%9F%E6%97%A0%E5%B9%BF/id6755949705?uo=4",
+    "png": "20844816a65bcd29997814e778a61a0b788823b8bd6028bb36aed96bd43d879d"
+  },
+  "icloud": {
+    "provider": "保留素材",
+    "url": "https://www.icloud.com/",
+    "png": "03574a682cd8ef207b19700c1730417413b5739dc58ec2226d5c6fe567911836"
+  },
+  "google-one": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/google-one/id1451784328?uo=4",
+    "png": "8774283e487ada306b6951a9f94d50019c161063f0cb78c9ee771307fcb20f26"
+  },
+  "onedrive": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/microsoft-onedrive/id477537958?uo=4",
+    "png": "4d8698ff77d84b08665d15bcb9cf0bb0f0d020531948b8290ff29d8cd96a28c0"
+  },
+  "notion": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/notion-notes-tasks-ai/id1232780281?uo=4",
+    "png": "0babb0c63025e9e59315df01f0b8890780e74a82fb6810d36907ef45f05cb2c5"
+  },
+  "adobe": {
+    "provider": "保留素材",
+    "url": "https://www.adobe.com/",
+    "png": "d5adcb76c1e965ea711c2547f167edffe618021eb453d63d9ffeaf30363e6706"
+  },
+  "canva": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215?uo=4",
+    "png": "ceea9fdcd8989edb0ee56826a56ca6f5f2f89d5e11eade07e96399953e3e0356"
+  },
+  "figma": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/figma/id1152747299?uo=4",
+    "png": "1fb9f33d1286b779bd3e88348b973da99d368451e43aeac307d9162bb87d0bae"
+  },
+  "github": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/github/id1477376905?uo=4",
+    "png": "e6425d0210ed6892b73b8a496a4017fba99a1a281020e0e67edae8fc388b3697"
+  },
+  "wps": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/cn/app/wps-office-%E6%99%BA%E8%83%BDai%E5%8A%9E%E5%85%AC%E5%8A%A9%E6%89%8B/id599852710?uo=4",
+    "png": "a4fc04c64265cc12a9f91e84bbf141c4b4563c88a5d61f49473faf2be9ab93c5"
+  },
+  "1password": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/1password-password-manager/id1511601750?uo=4",
+    "png": "fe4f17db9fccb6adb6a67f9eff644a71be3c9329c92f88add5ac8b1a56c440e7"
+  },
+  "wechat-read": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6/id952059546?uo=4",
+    "png": "8eedfdf543a41291beda75d7260d4b35ab72a50122264d6c58e756d8fe6d3876"
+  },
+  "zhihu": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/%E7%9F%A5%E4%B9%8E/id432274380?uo=4",
+    "png": "cde9885b19316be7856f0173019525e991a3dbaf870bb2ecaeee1c17a8310112"
+  },
+  "dedao": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/%E5%BE%97%E5%88%B0-%E8%AF%BE%E7%A8%8B%E5%90%AC%E4%B9%A6%E7%94%B5%E5%AD%90%E4%B9%A6/id1016323413?uo=4",
+    "png": "fa32d132680af0e60b54612e17f3e9ca27930acf46374b0591b5199c53bf8b64"
+  },
+  "kindle": {
+    "provider": "保留素材",
+    "url": "https://apps.apple.com/us/app/amazon-kindle-reading-app/id302584613?uo=4",
+    "png": "0e25f174d5146f47df321c48c1416bdc8d991248b1b27e50df2e72c05528ef80"
+  },
+  "cursor": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/cursor.svg",
+    "raw": "0cb51bddf264ae108926fd554c063ef40fc1aac3c5c921ddb39ad184e4e5d0ef",
+    "png": "1b53a4d2f172ff224bdfef33d304563012aa39ce6f16914deecfd79d7388e0e7"
+  },
+  "grok": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/grok.svg",
+    "raw": "9175fc90c22655160231976c849f25a03b888d7cc0e04c5f1b987b659bb07c95",
+    "png": "d6c90122cf32b9cb508a2a1ce424eeea5db8f8bafdc74302dce6e95d6e3ae6a7"
+  },
+  "qwen": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/qwen-color.svg",
+    "raw": "a158a0e3ed5b541e4f91384ece02c3acf0a0d81b7b11a46d77bafb248b09e32c",
+    "png": "a83726df677b7a7f1b280bac5cb5873160243c636d90d0c5e138ca7eab0276eb"
+  },
+  "poe": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/poe-color.svg",
+    "raw": "8a4b64f95c4c8d05eb90fbdd489acab747de6dfa2cf7b9c6f0ab28ea531939ac",
+    "png": "de6bbd52777b4670e0cd4d797a1366c15fa6e182cabf8116ed485732ff95e7f2"
+  },
+  "suno": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/suno.svg",
+    "raw": "591debb0ed912ff6cb89fc66a05f58e3291eb383c691c9dbf717927559d4eafc",
+    "png": "be8aec9889a023e8e0a72884ddda5dad76a5dc99f0d9b0b8da3997eca7a52a24"
+  },
+  "runway": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/runway.svg",
+    "raw": "dba3459264af7b4fffb5c4bfc909748e1ec1f122ffcaf0a8fbb626781888eaf2",
+    "png": "aff03cd5eeece30f4d85980d97f2c1c1670cc3960c1dd68ede4eb7248f8c0d7e"
+  },
+  "kling": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/kling-color.svg",
+    "raw": "a8aa4def0eb1c3ca0f0528597d28fa495249aa710aa403d3c571c47c81c6150c",
+    "png": "f2792f521e75ff78a49aa19f2c6094d533fdbd7c7183ddc6b611aa66cfc2f4e8"
+  },
+  "jimeng": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/jimeng-color.svg",
+    "raw": "a9afc64b9afae1990e3c9fa967b349927c3f6a148647ac5c6f016b1a31b39167",
+    "png": "314b716ddbd88dcdfcb52e521f7b859832f02580d0fb4d4e35c13028d029d923"
+  },
+  "minimax": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/minimax-color.svg",
+    "raw": "7f7187fa6d9b341ac5f22f6c5a970523afb439dc45566d64eb4f4b9b604d6b01",
+    "png": "5aaf637624ce321c6ec6021510a1b9d1aba3907379b4c01b1ebdce4316d69a35"
+  },
+  "mistral": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/mistral-color.svg",
+    "raw": "722f74b289d95486b43662fe24fa883b333701296f618406cd0ed502299170b6",
+    "png": "2d02fa53ef4be214eabeaae6e8531cfeb910e7b6fcfb70042fd41337c470364a"
+  },
+  "windsurf": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/windsurf.svg",
+    "raw": "e3c836aae05a3741e33d5c5a38d4167aacfbb69e480d098b8b94cad8c90e0d08",
+    "png": "22745b012ea9cb15914e1757ca6a49892aae367db38c37a26b8afc523594742f"
+  },
+  "replit": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/replit-color.svg",
+    "raw": "7d803ffdfc0d46aec134f656fd3c8815ee936a6726295eea5173d7122007eae5",
+    "png": "449667c19b1b62f3d5e4e7a87ff16fd8bf4a611216add450d8116933c6bac29e"
+  },
+  "huggingface": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/huggingface-color.svg",
+    "raw": "5d39d66bb6c9b026d3cb5de7bd9978dad3906570df2aca8f00078a6f8a3d0f5e",
+    "png": "eae58c4099db92570031b7aac7232ee3bdfd63ad2698e9feafeeedebe6692c10"
+  },
+  "lovable": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/lovable-color.svg",
+    "raw": "ab3b36b92ef69561b00f963eb3edaef9afdd598d67424991d74157419cd1d44e",
+    "png": "6163db565e1f73b63272eaf2127fa943636063e5c0736b32378fd7a404643301"
+  },
+  "trae": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/trae-color.svg",
+    "raw": "e7aca314ce71b8fa0a7aece005d585772bac24266fc6688cf398e622d4acaf02",
+    "png": "d8cf7fb5dab4414bd09ec77c52ba68f858398b3b6efcea6a9830f13ef8831ee5"
+  },
+  "zhipu": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/zhipu-color.svg",
+    "raw": "8174e65ff71647d5c705c920c953a82bd723d9e3e42887bdd4ffc9dfe51207a0",
+    "png": "8df926bb124bfb41ffa362fedec8e57db3ae5b7bfc9ff89fc835bd46238f3670"
+  },
+  "hunyuan": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/hunyuan-color.svg",
+    "raw": "510e7bb438506b5aadfaf8b9551d1606efd5b4171161a64a64204c72a453658a",
+    "png": "5674bb5376f2658155cd1794392357c116b6bd9dede4ff214d70ed890bb67ffe"
+  },
+  "elevenlabs": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/elevenlabs.svg",
+    "raw": "152a4a89fd5228924b6ccc91a72675966df35e3b69d1cf93a67b6866cf846584",
+    "png": "6ddb9ffce1cde09dddb4ed88b97312ccf28d3cbfdd70c5a9cd2f4307d93ac7f5"
+  },
+  "pika": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/pika.svg",
+    "raw": "3bafa1b7df7d42043a706df18b4d32f64f0dd6a82f4e4c780934b03a368227a2",
+    "png": "2768f7b4945ad640a3c57acc8a7386bc2e4c3926e8da8c814027559b88d2c8b2"
+  },
+  "dify": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/dify-color.svg",
+    "raw": "6c1704b6f14eb995d010549847b733dbbc54af66974a2bc62623fbdad4981c66",
+    "png": "f1f305017217e888fe8648a80df09c7826e9b17a2fdddc1aa917bed82a8b3d88"
+  },
+  "openrouter": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/openrouter-color.svg",
+    "raw": "17bede1b89166f824ee06753dc526a3f5e18b769706deaab09d04a3a98de1a78",
+    "png": "f8f3653a38e1284e8a19a4d89fd1899a1245e5c1784532b3ec1fe795279bb93e"
+  },
+  "notebooklm": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/notebooklm.svg",
+    "raw": "971c294f2ea030da8d322d30cb9ced3440939e4108457c789b710857a55debca",
+    "png": "0ca506f07b419bd095e79d87b29b278fb43be8cc025a5e8868222be02eb4fe3c"
+  },
+  "manus": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/manus.svg",
+    "raw": "8f70464df09b5b9e1643dcb7c0f2c6a2cfe3322b965b35d8e78b041f858b81b0",
+    "png": "85b003ff212cf8cb0d864a66995ce2c69e0da39811ce4ab7ac90b9c8fcf08082"
+  },
+  "ideogram": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/ideogram.svg",
+    "raw": "4025876b532d087ddecdaac90deef5a48addde8ca14bbdd408970ac395992103",
+    "png": "f31d79b85066b0876850d8ac3609344349f3da1f4cc7ff67eb012d134679560f"
+  },
+  "recraft": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/recraft.svg",
+    "raw": "e4e0c1843c4fd5bfc6550bbddf6ebce3e73e5091f7b7741c08c3dd5bc5a6143c",
+    "png": "60fab21e3eaeda90b9986ff97531686f20aa8249c0bc12c72ad4bf3316abaad4"
+  },
+  "copilot": {
+    "provider": "Lobe Icons",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/copilot-color.svg",
+    "raw": "50d59ef2ab0930de15d657dbd21628536b0fee1f2c88306cfb9970cc79b45b92",
+    "png": "71c693238b863b10f9c3df6e805d2b26f4f1fec12f63885cef40326fc31b01c6"
+  },
+  "apple-tv": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/apple-tv-plus.svg",
+    "raw": "dcfd56cfd5502524617588fbee79b05f3eeb5180135de5307bf035515d42b28c",
+    "png": "07f24e8024fee4a8e9d40c00bc50f27381728f899ff90e157de73bdfde6bc3f3"
+  },
+  "douyin": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/10/1b/d6101b5c-1f52-3623-2514-711a1eec0c87/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id1142110895",
+    "raw": "31d5b6a8a9a4c59a6dda21bac9297ba4f26f6cacfcdd1e42e08ca1631687977c",
+    "png": "78cdc824fc6685bac185ea52bb5af6148526389444407f48b5fe95c6eec459b1",
+    "rgba": "c7fdc48d977ef8383e0ede3b0705b1c2b78ea4205cf4af423b8c835a885c5080"
+  },
+  "migu-video": {
+    "provider": "官网",
+    "url": "https://www.miguvideo.com/favicon.ico",
+    "raw": "142646a425f31eb39e6667719326fe9aa09ba8fef42774a24121704640916667",
+    "png": "af2e9186a9200b992dc77bcf6ee36345732b9eb292bf48e0209386734c420494"
+  },
+  "hulu": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/hulu.svg",
+    "raw": "b1edb8d6ffa25fa030d9dbba46f0f686e6873d3d35b5f4cddc73dc913823b7e1",
+    "png": "a45226443ea06752b99876c4e375d86fd5f856490c9cc6936cc5b0b723bf9a41"
+  },
+  "hbomax": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/hbomax.svg",
+    "color": "000000",
+    "raw": "7d964ae20f0c9dc40d20ef9fab36658cb962443ae52fa7d075c20d12eb1b3e04",
+    "png": "83c092d8a4c112d1f841b27df56db01b8a1a57bb3b2572a834e66983c8b372d9"
+  },
+  "crunchyroll": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/crunchyroll.svg",
+    "color": "FF5E00",
+    "raw": "3b9c3d87339e18ec09f25e0c3eaffdc5ad4630df3d108fcd907e1b64c4cd13ea",
+    "png": "2dbdca0d44f0fc3321fbbb1efe2d57fa38d36ab159aa472de968eee4dc1a0ad7"
+  },
+  "xigua": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/dc/cf/95dccf80-c97b-7c57-f851-5668e10c5079/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id1134496215",
+    "raw": "8045a816af04262b57e0041dc263ab467d49841ea6b1f3b88d1e750764154edc",
+    "png": "3d728466c0e63985af3c53ff106375898ca38bfee50134b2ed68871e2a37b74f",
+    "rgba": "72e516a3255815de99482f7622511aaae898b4bbfe7dbd47fb96d49eaaeaae2d"
+  },
+  "sohu-video": {
+    "provider": "官网",
+    "url": "https://tv.sohu.com/favicon.ico",
+    "raw": "9b6d88b622ad1f62c0fdbd9ddd1687d416d97328995fd1ed1126c626ae2d58ac",
+    "png": "3f012ea1f228393945d0d4ea2274c26f085486352b270e931030c08649675850"
+  },
+  "acfun": {
+    "provider": "官网",
+    "url": "https://cdn.aixifan.com/ico/favicon.ico",
+    "raw": "45912eb39ed2e2010516a2bb07d8c226d2ff531e42fd977892ee900c4cc4a7e9",
+    "png": "ebe46deea755ab84c2865cc554c91c8de5e393d0063b0de9962726d4b668f33e"
+  },
+  "twitch": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/twitch.svg",
+    "raw": "a8eb365147d606ec498ea6e655e1e1397ee5c0bdbc096464d496e6f2f31a1c69",
+    "png": "c42827021350395f7b4e5475aada086436aed8149dc2f5d1f181bb8feead4990"
+  },
+  "plex": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/plex.svg",
+    "raw": "ae6e754dc2644c7ad6b41853cdac75812ccaeed4c2f08fcd88d81e2f3ec01dba",
+    "png": "fef6b2eabaea307e209b5c529b5451a8daec5c3f78b338ed5ef1963ad7f2cf3b"
+  },
+  "vimeo": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/vimeo.svg",
+    "color": "1AB7EA",
+    "guidelines": "https://press.vimeo.com/brand-guidelines",
+    "raw": "8769e0252009f9babc5f1de2ba6c0638411a2104e7f6f3af6b13cc8310cbd992",
+    "png": "4f6ea6f3510fa2d3729bef41db53dd2e8bfad78189d61443c21c2de9d7579ccc"
+  },
+  "tencent-sports": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/b2/eb/25b2eb9c-e24a-acbd-b193-cd423d411ca4/AppIcon-0-0-1x_U007epad-0-7-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id570608623",
+    "raw": "424aee4252276f8ef058ff2201efed1ab56290e7d1bf85e1e5cdcd306c4a085e",
+    "png": "5b564ab091cfa2bdbe99b8a2f31dd55169c8f781397dcc67ab50a385f3be69f2",
+    "rgba": "61a7cd7908f3a57df80e5873af2994adba2cac63aedc4f29ae393c3e0da6515e"
+  },
+  "youtube-music": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/youtube-music.svg",
+    "raw": "3d92bd8506a96b566f1ca995096421072eddef097ac9d50b50eacb72d33d95e4",
+    "png": "18c7bf77b9a7d14ef1fd1d680f608f73c5b63e391326dfadb5d20bef0763e2d4"
+  },
+  "kuwo": {
+    "provider": "官网",
+    "url": "https://www.kuwo.cn/favicon.ico",
+    "raw": "5d4dc8f8e5c598656f1bb9527a62b82a336482e295c14dccab1591e7d3a67a92",
+    "png": "514fc452e05e485ba0d37a6f32904da63f88ee2d349266d7a71a2c0c5994bd8b"
+  },
+  "qishui": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/70/a4/ba70a4b4-79a5-13f5-f14d-0a66e15f0b44/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id1605585211",
+    "raw": "42673f43ff8bb95e7e8881252910029d70da12288fd5f88256c8d3e5528869ee",
+    "png": "94ca6a36fcb1b13e90cf3829a91d130a31fe47fed8e40e63302ce5640ab057fa",
+    "rgba": "fe975405a8aa7cb8d2609a693b0f2dca6b28a88ac78ef8191e3727a917aeeb10"
+  },
+  "tidal": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/tidal.svg",
+    "color": "000000",
+    "raw": "99f2c0efba4e756b58da03fa35b5d163f1033e77671f1bf2931df29f8694e4af",
+    "png": "2fe01a38646e89f83ebc75f08732445712109a5205919d14d173f5f0d7a16797"
+  },
+  "deezer": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/deezer.svg",
+    "color": "A238FF",
+    "guidelines": "https://deezerbrand.com/document/37#/-/logo",
+    "raw": "928ee1c513ccf49c125956f8cb300558701a112eb2adaede966d032408cc480c",
+    "png": "4588e9bdfa3a77a741d84bb1892c653000b451305c8543ec96ebe62af5cd35e6"
+  },
+  "pocketcasts": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/pocketcasts.svg",
+    "color": "F43E37",
+    "raw": "d4bc33f5847310da10758889adad064dd00ed9bd3fd3aeb6fcc7c7e1a3fdbfdc",
+    "png": "96221c3c145cd8512dc9b74cc7b38af5280642978eec22bfedb08d53c128b366"
+  },
+  "apple-podcasts": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/apple-podcasts.svg",
+    "raw": "8b9a2e22588b1e79e0b1f8ed455b1b3e9b4aa14c0ecd4d0357f0ca8bfe807b31",
+    "png": "451514500ad8973fd142a957f605ce7cc5864bdb61eb5cc38682f3a69cb03ef6"
+  },
+  "xiaoyuzhou": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/6f/da/856fda4e-3d0d-b59b-e62c-5fe0ecc38577/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id1488894313",
+    "raw": "6e2a454a43d0008c39cf1b74b83c5de14c10d35364ebb5d954c2ad079692d49a",
+    "png": "ba4997ebb27d11fb40299dec0975aa88bf6b91fc115270ace84d3aca883b5257",
+    "rgba": "1e862b35b3dce2520aa88ea59cf8516a57fd7f59b85dd5673ea94161d1f1d239"
+  },
+  "bandcamp": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/bandcamp.svg",
+    "color": "408294",
+    "raw": "d8aba588023c3dc412ec4f8780b1f1c5c49c5079bc3b8b05ad4e175e9445a4d8",
+    "png": "261ad5bde715ef8da2a2dd9bbe73218c55bf1eb5e0b793b1c80164d7fbb81722"
+  },
+  "lastfm": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/lastdotfm.svg",
+    "color": "D51007",
+    "raw": "a592d8b976d76e7aa768dcbf71d75dd2df4f4a28d6b0eae628f08f7cf477c71f",
+    "png": "5c6a1ee988d507c1853dc21908778b35b767d3bf78ea7550515b1b8dbb0d8ccb"
+  },
+  "google-drive": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google-drive.svg",
+    "raw": "963477d7e4a0b0d8865dd7aec8e27d8fd9c3a4b4f2e5b81f9df8581f9f2eca11",
+    "png": "8c5b7144219b115f327c89be13cba1316790b0dd0d9ba055a362c59d6d02848b"
+  },
+  "dropbox": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/dropbox.svg",
+    "raw": "16fd819b4f0deac21770d225828f8e0789492f9209a0984a850169776778a43f",
+    "png": "7995cc3ecc4f7d2e33e9fe91b4bab512d06ac57077e30577ee61c963926ae635"
+  },
+  "115-drive": {
+    "provider": "官网",
+    "url": "https://115.com/favicon.ico",
+    "raw": "27217fc80a3ac0949acc55b43f9662a08bfab1026b6fee51e2a7f3151721b64a",
+    "png": "b65c2ccb619874aacd36a67c094aa36bd8be7f6edaf94f22164a16472099b215"
+  },
+  "tianyi": {
+    "provider": "官网",
+    "url": "https://cloud.dlife.cn/web/main/logo.ico",
+    "raw": "1aafed0eed261c134bcbe45af1a0c7c3885cf79a6865bdf42d02222db6191af2",
+    "png": "acf5ec609c6e96408d27949695d2c9df870c372bea063c45ecf2307affa31970"
+  },
+  "jianguoyun": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/bf/39/a3bf392e-dd82-f88a-ce01-8c90298bf096/AppIconLiquid-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id444442371",
+    "raw": "2b768b720a9ff8960ed97e2b2b45164975fe4caf175737d0936b11d5be64d215",
+    "png": "9b461b19ebd3d9329339b85acbcc37c89c417ef2c53463249e3940c8c7693fd5",
+    "rgba": "7309b7a8af5a2c5b7f4614fa50662b5a6446b550c56e5f0ecf825bb1351881d0"
+  },
+  "mega": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/mega.svg",
+    "color": "D9272E",
+    "raw": "9005a4d39cd8e5f40e1f547d96b548d6ea75a0b30faba377d9cbbe16b929bdab",
+    "png": "68cd53a7650750ea826d434da9ed867388345a883945dedac381a306eccdcc20"
+  },
+  "proton-drive": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/proton-drive.svg",
+    "raw": "41e54bcece802d099563caad1918b5f8d37af68d4fa51c95017eb58af807de1d",
+    "png": "2a190c77d6225c1dcd85408e19b04a136cf8541f829f0bf24efb659afc19e4ab"
+  },
+  "google-photos": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google-photos.svg",
+    "raw": "7ea54b41eab32c0b7c8ed613ae65341e5e9583962cecf190000c8656deff1a64",
+    "png": "75c43382a82f5671f2dda8e03ebfc30e598b4a649bfddbe7571585b2f5f24d98"
+  },
+  "box": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/box.svg",
+    "color": "0061D5",
+    "guidelines": "https://www.box.com/en-gb/about-us/press",
+    "raw": "c9ca7b6ad192cd1dcc82669eef3330037ba0f8b798cfe6fe7e98f40f998ed708",
+    "png": "11a3a18a05a6d37e79e341fe596eac88528d720c607d28b4c1d9f40bfc3e6335"
+  },
+  "xunlei": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/ce/8f/d9ce8f00-823e-6f70-a018-89b429ea2f21/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id1503466530",
+    "raw": "280a68dc7f76bd35a36f438063e1d57448a50f463f25fe6fae18aa61bde304d8",
+    "png": "d3cbf4751a560c9367a487f749ddefce355034610fc44dd45343f24651cc4765",
+    "rgba": "8882ba01277ab1d77f44f63bd91b6294165b975cd9d243396aa0782631d75abe"
+  },
+  "tencent-meeting": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/ee/5b/adee5b6e-755a-83be-2a58-fe0877852894/AppIcon-Release-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id1484048379",
+    "raw": "b3ccc138f4275180907eaf91a580c7ef8cd64be0c77f4fb6e5be9d60a3694f49",
+    "png": "7228bd700045f4fec58f21495d5be092f0b7ba6e6c9a3b3213b3c2693b1a34fa",
+    "rgba": "02746f12de82834de49e476ff2fedf265ceb617f9864af57b189a5f94c3468fd"
+  },
+  "baidu-wenku": {
+    "provider": "应用宝",
+    "url": "https://pp.myapp.com/ma_icon/0/icon_2696_1796956228/256",
+    "raw": "ad61653a3a785f19ca16be58a5a45718dc15e6ca36a848e15c0d66ee79eb7582",
+    "png": "5048066666f45659e6f6b40799711ebbbb00a9eb86b257bc77056ba9bc9cc239"
+  },
+  "jianying": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/0a/2c/fb0a2c6d-3567-b4d0-138d-f255f22b13c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id1458072671",
+    "raw": "4839f653c43853c5b33c3ee8ab84873ce8aeee6e60c608f05800024f44d7881b",
+    "png": "79ee323b6fb3c757e1b561f31ef1ad4b93d27d9d57e440322c71cfae6578c869",
+    "rgba": "b22bc38ea86db0f658fadffd44d844fc9c84859b789e079ac41674ec29cec630"
+  },
+  "feishu": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/c4/1f/d5c41f09-46ff-4a71-0e0c-d94eb2a1fe15/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id1401729613",
+    "raw": "afc082488dfe30b56bc6127bc61f0811ec184d327450d3980d837834ccf1e26c",
+    "png": "61bd6c5f915a81e5b7ab25cebe5218d5a7ab1a8c55d98da62e7f1468ac863189",
+    "rgba": "7d981ca9e9291a0fb7678d7071fac761988e17ccb3184410cc6e0d6b0ab0726a"
+  },
+  "dingtalk": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/3e/f8/9e3ef8be-8aa8-bf5d-f9a2-18524a630467/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id930368978",
+    "raw": "343dcedd94c11d04a87708592de23ce4d8186c8437a16e25b58dbc7196cfc969",
+    "png": "fbfaa211c4b73f14920cb51def1a6abbde9210710827eecfda339ac0e623e20d",
+    "rgba": "e7a1af24cbf3e0f13d57ee231a6394a83d93b31f82e4408cfebfe438a13f7f81"
+  },
+  "zoom": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/zoom.svg",
+    "raw": "02a7a0b2028eb5ab7a9259ec0f9e59e8293244691b535aefdeb2b106023f760c",
+    "png": "8df9fe1e059209c3b6bcd187b6cdf939c7f0e8bb0525f5e168b18cd47f63ff81"
+  },
+  "slack": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/slack.svg",
+    "raw": "62e556a75b94516fd8dcfa9c8ee4eae76268b4087ee927d91a5f2d3115d54118",
+    "png": "b93d63ab8fbebdf78b9e426b9c4a60e2c11078aca058a6d0436f6635f889a5de"
+  },
+  "jetbrains": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/jetbrains.svg",
+    "color": "000000",
+    "guidelines": "https://www.jetbrains.com/company/brand/",
+    "raw": "7086a4a78912dc77e73a951cc1b047b049701406574b9d8eedf3b17d307621fb",
+    "png": "dcc9193074f38da4fe32395863ac848367314408bf125d53a8f2ea5b403b511d"
+  },
+  "obsidian": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/obsidian.svg",
+    "raw": "8dd1855430357c5ce6f76e7722b5f6b68a712ad98d2be5be6ba77616bfc69754",
+    "png": "8c9e344c0cb89b6a512964d7830f7282777a64e8d56bba7f498b90d27f8665d7"
+  },
+  "bitwarden": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/bitwarden.svg",
+    "raw": "6fd26b78565e0a7f416f8512de904d7f827fd02898b48e3eba94ae6f2b21f3e7",
+    "png": "fd9f090e9faff3871c5fa5d7bf25077b521df078e4e549a35601fce00b5fd8b9"
+  },
+  "discord": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/discord.svg",
+    "raw": "c04059c1d13d99239ebd0b7df807e8c3d2f46439bd18a70c5fd3a0631bd7b310",
+    "png": "091d927389c916dcc56bad35c5393bc27c253ef491be5555e3e101095a40401f"
+  },
+  "docker": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/docker.svg",
+    "color": "6172FF",
+    "guidelines": "https://www.docker.com/company/newsroom/media-resources/",
+    "raw": "e91474e8e2ee0af54cb42104a0616625f678479a91c4a2bcbd2284352d78b57d",
+    "png": "4764e66db97e77522de6dad4108fdf61fa52650149d4055214d1d3fe89afe31e"
+  },
+  "cloudflare": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/cloudflare.svg",
+    "raw": "8d1880046ed223ffb4ca660d4f52cff986d6db310e25d87cd82eccd024b461f5",
+    "png": "a4fc7946469162152a586d6ec21e5584aa993d9f8aa9d20e3bcbc65355fdc3f4"
+  },
+  "proton-mail": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/proton-mail.svg",
+    "raw": "2cf6f56e7ac141fcc13e7b3bc3dbf19542910acee86bdc52f5ba3ee92e195997",
+    "png": "d8c3a25f7081cf6e0c831ad11eabc844fb80a415586b6b68a9d76435d50ad6a6"
+  },
+  "linear": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/linear.svg",
+    "color": "5E6AD2",
+    "raw": "90b91b61090f4f9c94f9cb24769642278f03e8eedcfe5680738cf3a186bfc00f",
+    "png": "fa33f32ce6139c845941ce9ffd39dc248332686153ce5871b85bc5291d091eb0"
+  },
+  "todoist": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/todoist.svg",
+    "color": "E44332",
+    "raw": "112b8e04327007cf75839bee7547718f334908c27700f9d5f5211062258510fe",
+    "png": "9cfc6ba628eadce116e0c4c3d388110a48f75f7e2734fda45e1a297d3409fc6f"
+  },
+  "trello": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/trello.svg",
+    "color": "0052CC",
+    "guidelines": "https://atlassian.design/foundations/logos",
+    "raw": "d1069cc5fc0174978356b5deb34c732dda5812875ea79d90d4a834169db55f04",
+    "png": "886c00f3b06f94e15844b7bdeec1489f1cc27c95d745924b4a024ef8fcb7e7fb"
+  },
+  "evernote": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/evernote.svg",
+    "color": "00A82D",
+    "guidelines": "https://evernote.com/about-us",
+    "raw": "47fd3e1994735b07063a704e604970c73f075172c156b381f25a71a7520a0de4",
+    "png": "785c1b0bb101e9a4c37c5a948f5dff4d5af6ce3a05c2ed4675227e2faa3b003e"
+  },
+  "ticktick": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/ticktick.svg",
+    "color": "4772FA",
+    "raw": "2c5e136be3f009e4ad66481c8cd85e04fe0775015af13bc27a7944db6ca3af8f",
+    "png": "9cf1e53cfccc2e96d1ce9c8f6d3c8f0fbc5f523f7b195849a2fbe48bc3aa32ee"
+  },
+  "raycast": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/raycast.svg",
+    "color": "FF6363",
+    "guidelines": "https://www.raycast.com/press",
+    "raw": "0daad0147951c8835e424ee2099e314a33d1c6c7f9b19eaa501504f6c89a06a4",
+    "png": "d2677d26d7dfaafe0db87b9ef250b9d1e0e757659f5605c0b1554157d5d4780e"
+  },
+  "deepl": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/deepl.svg",
+    "color": "0F2B46",
+    "raw": "e4d4aae5d6b2e48aae119bf1b787b4adbd1f4583c5ae729cce2016499f414493",
+    "png": "93278c9fe7b0af867cb23342eed039375a31d70d131239171e5b79a8feba45b1"
+  },
+  "grammarly": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/grammarly.svg",
+    "color": "027E6F",
+    "raw": "6ddcf298c1664c345a2bb723fe1b73d6294fb949b2f06c4df598a583d96153f7",
+    "png": "42a539942dff5aac1a51ccfbde27426222f706c712c3ce5c7238b555a7ef8f4c"
+  },
+  "gitlab": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/gitlab.svg",
+    "color": "FC6D26",
+    "guidelines": "https://about.gitlab.com/handbook/marketing/corporate-marketing/brand-activation/trademark-guidelines/",
+    "raw": "c7c39058bd1b6f9f40334383bd5136bb8c5ba5e6a24200f2d1f18365e2526e28",
+    "png": "9ef237b24c611645abd0e1d91410bcf6f8d611246c5ee6d082715fe1a70a557c"
+  },
+  "vercel": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/vercel.svg",
+    "color": "000000",
+    "guidelines": "https://vercel.com/geist/brands",
+    "raw": "57f1e4135486c566e9878fddd259f7f6bf8ec43f31e7e6e38a36d9e814a1c0e0",
+    "png": "5342e451eff845212acc365ea35f3209af7d2e9c3ebf420ffb5d3b2f16c22593"
+  },
+  "ximalaya": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/02/68/b40268df-ab7d-8a16-b13a-b1d356c3f067/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id876336838",
+    "raw": "920ef728ebcf03b29e5d691b629a771361c1551915fb3804ffb683b897867f39",
+    "png": "8c337b05628586e52a74ffaced21232e1f533a5c2eff65521a2a729cb420ea6d",
+    "rgba": "077a545485a7d1e619fc251eede88c1b2a79dfff20dbde69a63d523b41c0de3d"
+  },
+  "bilibili-comics": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/2b/56/d92b5628-a072-2743-e46e-4f6850440701/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id1426252715",
+    "raw": "8e603b126e4058b4910de975066057af5856de08339f3aa2a78abe99bf926373",
+    "png": "9e37179268bdbd95ec32c18777f2d65d6f0aaaabd7bae15213ae6d16da629666",
+    "rgba": "da382f05becf543b5abbbb6e8d124d648b12ff6a3aecbbbe02d467f1b04e50dd"
+  },
+  "qq-read": {
+    "provider": "应用宝",
+    "url": "https://pp.myapp.com/ma_icon/0/icon_10555_1797471292/256",
+    "raw": "e00ba2cd54ef818822f5a3d6f9c8fb29eb09e7db1bf9e27828861a84955fc6d7",
+    "png": "b9a233d5a08c98d47be1ae16e9ba5894d2136043e42b606e7fc94971ad3bff59"
+  },
+  "duolingo": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/duolingo.svg",
+    "raw": "0d0ff645903fac97ef79d0fab4bc34798c29101bb9fd3a072c68075534fdfd9e",
+    "png": "fd738d622c43b77b08b25c7a94f09b3eb407ac218b23e8a9409ed3587b5438ed"
+  },
+  "fanshu": {
+    "provider": "官网",
+    "url": "https://www.fanshu.cn/favicon.ico",
+    "raw": "0fc6980bec8cd0d4b7516764883ea41aa2ce62674f376124f075deb127d57f99",
+    "png": "b2c94052aa7d03aa3b0e4982f7da4a18745494c40991fe1a605b8085b57886cf"
+  },
+  "audible": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/audible.svg",
+    "color": "F8991C",
+    "raw": "da672f9be930294a7bac8992bb61d78248e30bbdc006efb03abbeb871922b787",
+    "png": "350daeb7e829ac59255ee424723222944645f285211f20f12aa80112d20d6599"
+  },
+  "coursera": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/coursera.svg",
+    "color": "0056D2",
+    "raw": "18771614094903a590de01de89d01fbfcc250fb2c94a409bbc7aba648c9123f8",
+    "png": "e1f2292fb1cd0653f5618043968f0c5379ab6591d72cc67e487ea5b033a85ee7"
+  },
+  "udemy": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/udemy.svg",
+    "color": "A435F0",
+    "guidelines": "https://support.udemy.com/hc/en-us/articles/8926753692567-Trademark-Usage-Guidelines",
+    "raw": "6047d9b27eb081530d9b75edf7ce3d621a65ce144803757d55ba8ffa90aa198d",
+    "png": "f6ca100bf9690d1b672c714e6f111608a5e9bf686be4d38a65ceb3cadbf17619"
+  },
+  "medium": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/medium.svg",
+    "color": "000000",
+    "guidelines": "https://medium.design/logos-and-brand-guidelines-f1a01a733592",
+    "raw": "411fbe8f2b7d631db8ac0a18b0e248639413fb8c263a71ed8bc9934049b6a7d1",
+    "png": "4ab6c4f3d7be5e0cfdc3124ca38f1e0e2a02dd857f565ee20c1c820acbbe7d05"
+  },
+  "substack": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/substack.svg",
+    "color": "FF6719",
+    "raw": "2ccf1b8fcdda9a8073e5bcfbb57c1a99e114eba05a8d274ba7b2ed05d19b302a",
+    "png": "1c2f63ae146a225aff7c0b45c0aa9e6c1a4db6af1e162b109340d05f3f11a403"
+  },
+  "youdao": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/a5/dd/aaa5ddb0-fbbf-b568-0607-80b26accb377/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id353115739",
+    "raw": "6a7a0d44b315248447b5b531598d310ca880c4717148d1d51db5bea3a50996e9",
+    "png": "fb256e54bc0bca1b55998cc3bc8ca8623e3656322d33d87da17cca981e295a7f",
+    "rgba": "a74ace4a01ec525a8305ae7c30f8951e4a708042c492c74b496f84a4620baa9a"
+  },
+  "jd": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/bd/b9/c8bdb98a-7a65-0296-8359-5bc479668328/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id414245413",
+    "raw": "c8cc4ee7e5d66c053e17053581fedfd101fac4520f9c58b83a3721f1321c61d8",
+    "png": "be8857dc6ce56cb9dc09874aa440ebf9ae1b4fd658bd395b00a2d1d5a31239d3",
+    "rgba": "9516f3b54183a315c4f9123783b6d7fd18a6718d3c177aa13b1de321e0471c12"
+  },
+  "taobao": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/taobao.svg",
+    "color": "E94F20",
+    "raw": "4a4217ed77981c3db0c46e4d6ebdf4e9e2e6171d51f5c1584f49b8e4cd97d0e0",
+    "png": "84b33113b3fb8832e44dd5c3eeb96917dab3d1f10445538aa76ed37873b75f7f"
+  },
+  "qq": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/2e/08/692e084a-10e3-e675-5614-53a848afa4ea/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id444934666",
+    "raw": "a058c41fca7196808675b6e2a05d88818b12ba35a78c7f4e6779031b2ae0782b",
+    "png": "8acef36a8fd708c584670dada594f52f740bb43c419110053b199fe393366351",
+    "rgba": "3815739318e4d45ab9035ed0446d304e63d5b020eeb3c50041a4cfc98547d8e5"
+  },
+  "apple-one": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/apple.svg",
+    "raw": "72ab034548d45f1bfa327f97b9fb96f7931362a8296289b1512bbe44512df235",
+    "png": "2e784669f2a0af46699fe44fcccccc2e12e80f77ec1cff30907214c5bf79f6f8"
+  },
+  "meituan": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/a7/7a/8da77abf-ab16-05f2-9968-4664e0376795/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id423084029",
+    "raw": "56aefce42a700c51b648f0943cc121e2ba9d63613e34dab1cff58bd46e7d4298",
+    "png": "edcb49f5ab9ad0a59e86d5de5a6d1ed648d8cc4295041771c622cf7efc8baf57",
+    "rgba": "4d7c9f9932ae1cccb0752078474619fc671324ddcdc774b21eb44e31d240d7ca"
+  },
+  "sams": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/f4/e1/00f4e1e0-70f2-d3a1-33bd-e133fb35b52f/AppIcon-1x_U007emarketing-0-5-0-85-220-0.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id818237113",
+    "raw": "877f83873f586ac9f88bb8f7b0156f245a4c335604c01bc09706482b8ba66dee",
+    "png": "62f39cdbb7d05d1f02ffc736fe9cc64cd534faea417e2f9729f91b1fe5ced9de",
+    "rgba": "7840cf604fbcea45bffe3fb4e637315f3e3504bbd00ac83a6327ad5f53b4e9dd"
+  },
+  "keep": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/00/88/de008810-ddec-2b1b-f8c4-35004a6b336b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id952694580",
+    "raw": "6bcc7e4c914fa3b395696bbc1a73401f8c24ec0ef119f68ca3dd1c066d2d70f2",
+    "png": "7fafaf33e4c5aecba881dafad520ee3f2d8d18c5b158a63c68377dd4e3498e9a",
+    "rgba": "762e3b10163fc53953a88b05c09c854e11e328e62bd0788765e4a4a1db5031e1"
+  },
+  "xbox": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/xbox-game-pass.svg",
+    "raw": "b62020cab3d5b49edb892cc9ad4dc47a0983e5d533dac29b6805c87b98642088",
+    "png": "72b990c26ac6de683b39b665b16b800a8959351a902327af0a4449a27dfa3885"
+  },
+  "playstation": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/playstation-plus.svg",
+    "raw": "d3d6713078afbb937da47f1b7903f6c5d32577a0dd68b8c1a0c1ed3b15f792d5",
+    "png": "0091e1f1595037dfc313876c7420294621f7fa40f7d85ebb0ecc0388763951e9"
+  },
+  "nintendo": {
+    "provider": "Dashboard Icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/nintendo-switch.svg",
+    "raw": "015647559c35d2ed564b25fa88160023ddd715f9fcf6e278d7975bf0fa90ae75",
+    "png": "7808d1971573a3245c2d6e7cf10856075ee6d0c41f61e3f7e308332f487ada9f"
+  },
+  "steam": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/steam.svg",
+    "color": "000000",
+    "guidelines": "https://partner.steamgames.com/doc/marketing/branding",
+    "raw": "5eef8f31106b81956ed908490bcf8c73abe476aa58bb9041acdf70b0d42ebcae",
+    "png": "2d65320e2092b91c98385a08f7eead62be877cc48a77007f87ebf48749c21470"
+  },
+  "strava": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/strava.svg",
+    "color": "FC4C02",
+    "raw": "d35fc3af2d7f4f86d152bac009c33ac27660ffa0efde39e6a8137e32bebdf6b8",
+    "png": "5f7d6d741d6cecc023f22fa86a7ef845da047140dc099e035deb8c340a913a39"
+  },
+  "patreon": {
+    "provider": "Simple Icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/patreon.svg",
+    "color": "000000",
+    "guidelines": "https://www.patreon.com/brand",
+    "raw": "19b2589a0ab396e942aac60d7a8bd84b3d8c207bae1fa668c7b2f539e31decaa",
+    "png": "cfb0d2b25cb8f8259ae7a511b9bf8c4873c1feed67a13e4a68a9d67e4bb74dbc"
+  },
+  "xiaohongshu": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/6b/eb/c96beb80-9c94-55ab-94ec-678d12929a43/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id741292507",
+    "raw": "f64b462141498b7d1a1ee99b4404c6ba51b142ededba39979079eea7ed1f0e6e",
+    "png": "ec9805fa4c460bdfc5cefcaf04c1ae9ff3d26978e69b6d7190e46705592b9414",
+    "rgba": "31455e0966b203970debeb601615e56db67955ef938a974125f8666f3e7c79b3"
+  },
+  "ctrip": {
+    "provider": "App Store",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/54/fa/d354fa63-59cb-b16a-71f5-5cfe152b790d/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/cn/app/id379395415",
+    "raw": "40089a1d2c4ef5b484319cfed6ca66efc032d201fb4a229030444d772791430f",
+    "png": "6fb4c582606595e260d52954207281edc6f09743e06cc5379aef0de6d474a209",
+    "rgba": "898c795172586aa5a661073af3fca6feb37f6ae5ada08d65d6a02f6cb7265b8f"
+  }
+}
